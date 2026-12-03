@@ -13,7 +13,7 @@ import csv
 from collections.abc import Sequence
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ValidationError
 
 from common import run_main
 from common.config import DATA_DIR, get_settings
@@ -137,9 +137,19 @@ def main(provider: LLMProvider | None = None) -> None:
             format=schema,  # the server constrains generation to this schema
             options={"temperature": 0},
         )
-        parsed = TicketTriage.model_validate_json(raw.message.content)
-        show("constrained output", parsed.model_dump())
-        print("  Constrained decoding guarantees the shape. Pydantic still checks the values.")
+        show("ticket", f"{ticket['subject']}")
+        show("constrained output", raw.message.content[:200])
+        try:
+            parsed = TicketTriage.model_validate_json(raw.message.content)
+            show("Pydantic validation", f"passed: {parsed.category}/{parsed.priority}")
+        except ValidationError as err:
+            show(
+                "Pydantic validation", f"FAILED: {err.errors()[0]['loc']} {err.errors()[0]['msg']}"
+            )
+        print(
+            "  Constrained decoding guarantees valid JSON in the right shape, not correct values:"
+        )
+        print("  keep validating, and keep the retry loop from step 2 for when validation fails.")
     else:
         print("  (skipped: needs the Ollama provider)")
 
