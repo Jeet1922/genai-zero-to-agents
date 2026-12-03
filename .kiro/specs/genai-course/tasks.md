@@ -65,14 +65,14 @@ full `make lint test`, Conventional Commit, push.
   - [x] 3.10 01.10 NumPy and pandas essentials
   - [x] 3.11 Module wrap-up; commit; push
 
-- [ ] 4. Module 02 — AI Foundations
-  - [ ] 4.1 02.01 AI vs. ML vs. DL vs. GenAI
-  - [ ] 4.2 02.02 How machines learn
-  - [ ] 4.3 02.03 First model with scikit-learn
-  - [ ] 4.4 02.04 Neuron and tiny network from scratch in NumPy
-  - [ ] 4.5 02.05 Same network in PyTorch
-  - [ ] 4.6 02.06 Overfitting, splits, metrics
-  - [ ] 4.7 Module wrap-up; commit; push
+- [x] 4. Module 02 — AI Foundations
+  - [x] 4.1 02.01 AI vs. ML vs. DL vs. GenAI
+  - [x] 4.2 02.02 How machines learn
+  - [x] 4.3 02.03 First model with scikit-learn
+  - [x] 4.4 02.04 Neuron and tiny network from scratch in NumPy
+  - [x] 4.5 02.05 Same network in PyTorch
+  - [x] 4.6 02.06 Overfitting, splits, metrics
+  - [x] 4.7 Module wrap-up; commit; push
 
 - [ ] 5. Module 03 — Language Models and Transformers
   - [ ] 5.1 03.01 Tokenization (BPE from scratch, tiktoken, HF tokenizers)

@@ -190,4 +190,4 @@ uv run pytest modules/01-python-for-developers/10-numpy-and-pandas --target=exer
 
 ## Next
 
-02.01 — AI vs. ML vs. Deep Learning vs. Generative AI (Module 02, coming next)
+[02.01 — AI vs. ML vs. Deep Learning vs. Generative AI](../../02-ai-foundations/01-ai-ml-dl-genai/README.md)

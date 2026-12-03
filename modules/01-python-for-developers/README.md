@@ -47,4 +47,4 @@ By the end of this module you will be able to:
 
 ## Next module
 
-Module 02 — What Is AI? Foundations.
+[Module 02 — What Is AI? Foundations](../02-ai-foundations/README.md)
