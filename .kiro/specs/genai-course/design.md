@@ -44,25 +44,30 @@ so no lesson test touches the network.
 ```python
 Role = Literal["system", "user", "assistant", "tool"]
 
+
 class ToolCall(BaseModel):
     id: str
     name: str
-    arguments: dict[str, Any]          # already JSON-decoded; validation is the caller's job
+    arguments: dict[str, Any]  # already JSON-decoded; validation is the caller's job
+
 
 class Message(BaseModel):
     role: Role
     content: str = ""
     tool_calls: list[ToolCall] = []
-    tool_call_id: str | None = None    # set when role == "tool"
+    tool_call_id: str | None = None  # set when role == "tool"
+
 
 class ToolSpec(BaseModel):
     name: str
     description: str
-    parameters: dict[str, Any]         # JSON Schema (usually from a Pydantic model)
+    parameters: dict[str, Any]  # JSON Schema (usually from a Pydantic model)
+
 
 class Usage(BaseModel):
     input_tokens: int
     output_tokens: int
+
 
 class ChatResponse(BaseModel):
     content: str
@@ -71,19 +76,29 @@ class ChatResponse(BaseModel):
     model: str
     latency_ms: float
 
+
 class LLMProvider(Protocol):
     name: str
     model: str
-    def chat(self, messages: Sequence[Message], *, tools: Sequence[ToolSpec] | None = None,
-             temperature: float | None = None, max_tokens: int | None = None,
-             json_mode: bool = False) -> ChatResponse: ...
+
+    def chat(
+        self,
+        messages: Sequence[Message],
+        *,
+        tools: Sequence[ToolSpec] | None = None,
+        temperature: float | None = None,
+        max_tokens: int | None = None,
+        json_mode: bool = False,
+    ) -> ChatResponse: ...
     def stream(self, messages: Sequence[Message], **kwargs: Any) -> Iterator[str]: ...
     async def achat(self, messages: Sequence[Message], **kwargs: Any) -> ChatResponse: ...
     def astream(self, messages: Sequence[Message], **kwargs: Any) -> AsyncIterator[str]: ...
 
+
 class EmbeddingProvider(Protocol):
     name: str
     dimension: int
+
     def embed(self, texts: Sequence[str]) -> list[list[float]]: ...
 ```
 
