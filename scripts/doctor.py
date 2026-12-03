@@ -134,8 +134,7 @@ def check_groups(installed: Callable[[str], bool] = is_installed) -> list[CheckR
                     name,
                     "WARN",
                     f"not installed (needed for Module {modules})",
-                    f"When you reach Module {modules.split(',')[0].rstrip('+')}: "
-                    f"uv sync --group {group}",
+                    f"When you reach Module {modules[:2]}: uv sync --group {group}",
                 )
             )
     return results
