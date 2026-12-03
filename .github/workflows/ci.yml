@@ -70,14 +70,30 @@ jobs:
 
   lessons:
     # Runs every lesson's main.py for real and keeps the output as an artifact.
-    # This is how "Run It" sample output in each README is captured.
+    # This is how "Run It" sample output in each README is captured. CI uses a smaller
+    # Ollama model than the course default so all lessons finish on a 4-core CPU runner.
     if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GENAI_OLLAMA_MODEL: qwen2.5:1.5b
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v7
       - run: uv python install 3.12
       - run: uv sync --all-groups
+      - name: Cache Ollama models
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-models-${{ env.GENAI_OLLAMA_MODEL }}
+      - name: Install and start Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama 2>/dev/null || true
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:11434/api/tags > /dev/null && break; sleep 1; done
+          ollama pull "$GENAI_OLLAMA_MODEL"
       - name: Run lessons
         run: uv run python scripts/run_lessons.py
       - uses: actions/upload-artifact@v5

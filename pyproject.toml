@@ -46,6 +46,13 @@ nlp = [
     "transformers>=4.46",
     "sentence-transformers>=3.3",
 ]
+# Module 04+: LLM provider SDKs and retry helpers
+llm = [
+    "ollama>=0.4",
+    "openai>=1.50",
+    "anthropic>=0.40",
+    "tenacity>=9.0",
+]
 
 [[tool.uv.index]]
 name = "pytorch-cpu"
@@ -89,7 +96,7 @@ files = ["common"]
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["tiktoken", "tiktoken.*", "transformers", "transformers.*", "tokenizers", "tokenizers.*", "sklearn", "sklearn.*", "ollama", "ollama.*", "openai", "openai.*", "anthropic", "anthropic.*", "sentence_transformers", "sentence_transformers.*"]
+module = ["tenacity", "tenacity.*", "tiktoken", "tiktoken.*", "transformers", "transformers.*", "tokenizers", "tokenizers.*", "sklearn", "sklearn.*", "ollama", "ollama.*", "openai", "openai.*", "anthropic", "anthropic.*", "sentence_transformers", "sentence_transformers.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
