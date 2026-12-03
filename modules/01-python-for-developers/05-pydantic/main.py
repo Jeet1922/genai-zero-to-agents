@@ -38,10 +38,10 @@ class Customer(BaseModel):
     email: str = Field(pattern=r"^[^@\s]+@[^@\s]+\.[a-z]{2,}$")
     tier: Literal["standard", "plus", "pro"] = "standard"
 
-    @field_validator("email")
+    @field_validator("email", mode="before")  # runs BEFORE the pattern check
     @classmethod
-    def lowercase_email(cls, value: str) -> str:
-        return value.lower()
+    def lowercase_email(cls, value: object) -> object:
+        return value.lower() if isinstance(value, str) else value
 
 
 class TicketEvent(BaseModel):
