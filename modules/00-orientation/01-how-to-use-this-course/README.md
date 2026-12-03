@@ -21,11 +21,28 @@ This course asks you to do the same thing.
 
 ## The Big Idea (Plain English)
 
-Learning AI engineering is like learning to cook in a professional kitchen. First you learn the
-knives (Python), then why heat changes food (how models learn), then the classic recipes (calling
-models, retrieval, tools), and only then do you run a station during dinner service (agents,
-multi-agent systems, production). Skipping ahead works for a while, until something burns and
-you don't know why.
+Learning AI engineering is like learning to cook in a professional kitchen. A new cook does not
+start by running the grill on a Friday night. They start with knives, because every later task
+depends on cutting quickly and safely. Here the knives are Python (Module 01): you will use its
+data structures, decorators, and async features in every lesson that follows.
+
+Next the cook learns why heat changes food: why a sauce splits, why meat rests. That is the
+theory that lets them fix a dish nobody taught them. In this course that layer is Modules 02 and
+03, which explain how models learn and how a language model produces text. After that come the
+classic recipes: calling a model (04), retrieving documents (05 and 06), and letting a model use
+tools (07). Only then does the cook run a station during dinner service, where many recipes run
+at once and things go wrong under pressure. That is agents, multi-agent systems, protocols, and
+production (08 to 15).
+
+Kitchens also taste as they go. A cook checks the seasoning after every step, not only when the
+plate reaches the customer. Each lesson here has the same habit built in: you run `main.py`,
+compare the output with the README, and run the tests before you move on.
+
+The analogy breaks down in two places. First, a kitchen apprenticeship is strictly linear, but
+this course is a dependency graph: some modules (for example MCP, Module 10) only need tools
+(07), so you can jump to them early. Second, classic recipes barely change, while AI tooling
+changes every few months. That is why the course teaches the mechanism under each tool, so the
+knowledge survives the next library release.
 
 ## Where You've Seen This
 
@@ -37,7 +54,23 @@ the same order.
 
 ## How It Actually Works
 
-### The learning path
+### The problem: GenAI knowledge has hidden prerequisites
+
+Suppose you skip straight to agents. An agent framework hides a loop: call the model, parse a
+tool request, run the tool, append the result to the conversation, call the model again. When
+the agent misbehaves, the cause is almost always one layer down. The conversation list was
+mutated by a helper (Module 01), the model was asked for JSON it could not produce reliably
+(Module 04), or the retrieved documents were wrong (Module 06). Without those layers you can
+only change prompts and hope. The course is ordered so that every layer you depend on has
+already been taken apart once.
+
+### The learning path is a dependency graph
+
+A **dependency graph** is a set of items plus arrows saying "this needs that first". You already
+use one every day: a build tool orders compile steps from it, and a package manager installs
+libraries in an order that respects it. Any order that visits every item after all of its
+prerequisites is called a **topological order**. The module numbers 00 to 15 are one
+topological order of the graph below, but not the only one.
 
 ```mermaid
 flowchart LR
@@ -60,7 +93,12 @@ flowchart LR
 *What to notice:* everything flows through Module 04, the provider-neutral LLM interface. MCP
 (10) only needs tools (07), so you can take it earlier if your work needs it.
 
-### Time estimates
+Reading the graph gives you two practical rules. You may reorder modules as long as every arrow
+still points forward in your plan. For example, 00, 01, 02, 03, 04, 07, 10 is a valid order for
+someone whose job needs MCP soon. And if a lesson feels confusing, follow its arrows backwards:
+the gap is usually in a module it depends on.
+
+### Time estimates and how the plan is computed
 
 | Module | Hours | Module | Hours |
 |---|---|---|---|
@@ -74,7 +112,64 @@ flowchart LR
 | 07 Tools | 4 | 15 Capstone | 12 |
 
 The total is about 112 hours. The root README's module table is the source of truth;
-`main.py` reads it from there.
+`main.py` reads it from there. Keeping one source of truth and deriving everything else from it
+is the same rule you follow for configuration or database schemas: two copies of a number
+eventually disagree.
+
+`main.py` turns the total into a plan with two formulas:
+
+- weeks = ⌈ total hours ÷ hours per week ⌉. The symbol ⌈x⌉ means **ceiling**: the smallest whole
+  number that is at least x. You cannot finish in 18.67 weeks; the last partial week still counts.
+- months = weeks ÷ 4.33, because a year of 52 weeks divided by 12 months is about 4.33 weeks per month.
+
+**Worked example by hand** (the default `HOURS_PER_WEEK = 6`):
+
+| Step | Calculation | Result |
+|---|---|---|
+| Sum the table | 1 + 10 + 8 + 10 + 7 + 5 + 10 + 4 + 9 + 5 + 7 + 6 + 6 + 5 + 7 + 12 | 112 hours |
+| Divide by pace | 112 ÷ 6 | 18.67 |
+| Round up | ⌈18.67⌉ | 19 weeks |
+| Convert | 19 ÷ 4.33 | 4.39, printed as 4.4 months |
+
+These match the "Run It" output: `weeks to finish 19` and `months 4.4`. At 3 hours a week the
+same formula gives ⌈112 ÷ 3⌉ = ⌈37.33⌉ = 38 weeks; at 15 hours it gives ⌈7.47⌉ = 8 weeks. The
+relationship is inverse, not linear: doubling your hours roughly halves the weeks.
+
+Exercise 3 applies the same idea per module with a **running total** (the sum so far). For
+modules of 1, 10, and 8 hours at 6 hours a week, the running totals are 1, 11, and 19, so the
+modules finish in weeks ⌈1 ÷ 6⌉ = 1, ⌈11 ÷ 6⌉ = 2, and ⌈19 ÷ 6⌉ = 4.
+
+### How `main.py` reads the table: a regular expression, traced
+
+A **regular expression** (regex) is a small pattern language for matching text. The pattern in
+`main.py` is:
+
+```python
+ROW = re.compile(r"^\|\s*(\d{2})\s*\|\s*([^|]+?)\s*\|[^|]*\|\s*([\d.]+)\s*h\s*\|")
+```
+
+Each piece, left to right:
+
+| Piece | Meaning |
+|---|---|
+| `^\|` | the line starts with a literal pipe character (the backslash makes it literal) |
+| `\s*` | zero or more whitespace characters |
+| `(\d{2})` | group 1: exactly two digits, the module number |
+| `([^\|]+?)` | group 2: one or more characters that are not a pipe, as few as possible (`+?` is "lazy") |
+| `[^\|]*\|` | skip the whole "What you build" column |
+| `([\d.]+)\s*h` | group 3: digits and dots, followed by `h`, the hours |
+
+Traced on the real row for Module 01:
+
+```text
+| 01 | [Python for Experienced Developers](modules/01-python-for-developers/README.md) | A ticket-processing toolkit: ... | 10 h | Local | Available |
+```
+
+Group 1 is `01`. Group 2 is the whole link, `[Python for ...](modules/...)`. The skip consumes
+the toolkit description. Group 3 is `10`. A second regex, `LINK`, then replaces `[text](target)`
+with just `text`, so the title becomes `Python for Experienced Developers`. Header rows such as
+`| # | Module | ...` do not match, because `#` is not two digits. That is how the pattern skips
+them without any special-case code.
 
 ### Anatomy of a lesson
 
@@ -86,11 +181,36 @@ The total is about 112 hours. The root README's module table is the source of tr
 | `solutions/exercises.py` | Reference answers |
 | `test_lesson.py` | Tests for `main.py` and the exercises; they run offline with a fake model |
 
-### How lessons stay runnable
+### How tests find lesson code without imports
+
+In Python, a **module** is one `.py` file, and a **package** is a folder of modules that can be
+imported with `import name`. A name in an `import` statement must be a valid **identifier**:
+letters, digits, and underscores, not starting with a digit. `01-how-to-use-this-course` breaks
+both rules, so `import` cannot reach it.
+
+The root `conftest.py` (a file pytest loads automatically to share **fixtures**, which are
+reusable setup functions injected into tests by parameter name) solves this with three steps
+from `importlib.util`:
+
+1. `spec_from_file_location(name, path)` builds a **module spec**: a small record saying "a module
+   called `name` can be loaded from this path".
+2. `module_from_spec(spec)` creates an empty module object.
+3. `spec.loader.exec_module(module)` runs the file's code inside that object, so its functions
+   become attributes.
+
+The unique `name` is built from a hash of the file path, so the many files called
+`test_lesson.py` or `main.py` across the course never overwrite each other in `sys.modules`,
+Python's cache of loaded modules. The `exercises` fixture uses the same mechanism and picks
+`solutions/exercises.py` or your `exercises.py` based on `--target`.
+
+### How lessons stay runnable offline
 
 Lessons from Module 04 on call models through `common.llm.get_provider()`. Tests swap in
 `FakeLLM`, which returns scripted answers, so tests need no network, model, or API key. This is
 ordinary dependency injection: the code depends on an interface, and tests inject a test double.
+An **autouse fixture** (one that runs for every test without being requested) sets
+`GENAI_PROVIDER=fake` before each test, so a forgotten setting can never make the test suite
+call a paid API.
 
 ### How to study
 
@@ -99,6 +219,55 @@ ordinary dependency injection: the code depends on an interface, and tests injec
 3. Do at least two "Experiment" prompts. Change the code and predict the result before you run it.
 4. Do the exercises and check them with `--target=exercises`.
 5. Read one "Go Deeper" resource before moving on.
+
+Predicting before running matters more than it looks. A wrong prediction shows you exactly which
+part of your mental model is off, which a passive read never does.
+
+### Limits of the plan
+
+The hour estimates assume you run every example and do the exercises, but not every Go Deeper
+resource. Modules 02 and 03 can take longer for people with no statistics background. Downloads
+(models, PyTorch) add wall-clock time that is not study time. Treat the weeks figure as a budget
+to adjust after Module 01, not as a promise.
+
+### Check your understanding
+
+1. Can you take Module 10 (MCP) before Modules 05 and 06?
+
+   <details><summary>Answer</summary>
+
+   Yes. In the dependency graph, 10 depends only on 07, which depends on 04. Retrieval (05, 06)
+   is not on that path, so any order that keeps 04 → 07 → 10 is valid.
+
+   </details>
+
+2. At 4 hours a week, how many weeks does the 112-hour course take?
+
+   <details><summary>Answer</summary>
+
+   112 ÷ 4 = 28 exactly, and the ceiling of a whole number is itself, so 28 weeks.
+
+   </details>
+
+3. Why does the regex not match the table's header row?
+
+   <details><summary>Answer</summary>
+
+   Group 1 requires exactly two digits right after the first pipe. The header row has `#`
+   there, so the match fails at that point and the row is skipped.
+
+   </details>
+
+4. Why can't a test simply write `import main` to load a lesson's `main.py`?
+
+   <details><summary>Answer</summary>
+
+   The lesson folder is not an importable package (its name starts with digits and contains
+   hyphens), and every lesson has a `main.py`, so a plain `import main` would either fail or
+   load whichever `main.py` happens to come first on the import path. The `lesson` fixture
+   loads the file by its exact path under a unique name instead.
+
+   </details>
 
 ## Code Walkthrough
 

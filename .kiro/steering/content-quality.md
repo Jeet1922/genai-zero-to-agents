@@ -27,6 +27,30 @@ inclusion: always
   The first use of a glossary term in a lesson is bolded and the glossary links back to that lesson.
 - Do not copy or closely paraphrase passages from external sources. Summarize in original words and link out.
 
+## Theory depth standard (applies to every lesson)
+
+The learner has no AI/ML background. A lesson must teach the concept fully on its own page;
+"Go Deeper" links are for going further, never for filling gaps. Concretely:
+
+- **The Big Idea (Plain English)**: 2–4 paragraphs. Develop one analogy properly, walk it through
+  the concept step by step, then say explicitly where the analogy breaks down.
+- **How It Actually Works** is the core of the lesson (roughly 1,500–3,000 words for concept
+  lessons; shorter only for purely practical lessons). It must contain, in this order where it applies:
+  1. **The problem**: what goes wrong without this idea, with a concrete example.
+  2. **Intuition, built step by step**: start from something the learner already knows and add
+     one idea at a time. Never introduce a term before it is defined.
+  3. **Precise definition**: the formula or algorithm, with every symbol defined in words, units
+     and shapes stated, and what each part of the formula *does*.
+  4. **Worked example by hand**: small numbers (2–4 items) computed step by step in a table or
+     list, so the learner can verify every number with a calculator. Numbers must be correct.
+  5. **Why it is designed this way**: the alternatives that were tried and why they lose.
+  6. **Variants and related ideas** the learner will meet in practice and in later lessons.
+  7. **Failure modes and limits**: when it breaks, how to recognise it, when not to use it.
+  8. **Check your understanding**: 3–5 questions with answers hidden in `<details>` blocks.
+- Every new term is **bolded** on first use and defined in the same sentence or the next.
+- Use more than one diagram where it helps (a structure diagram and a process/sequence diagram).
+- Results quoted in the text must match the "Run It" output exactly; never invent results.
+
 ## External reference rules ("Go Deeper")
 
 - 2–5 resources per lesson. Each entry has: type label, difficulty, title + author, link,

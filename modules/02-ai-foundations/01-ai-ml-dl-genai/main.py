@@ -157,11 +157,7 @@ def main() -> None:
     table(["message", "truth", "rules", "learned"], rows)
     show("rules accuracy", f"{accuracy([rule_classify(t) for t in texts], truth):.0%}")
     show("learned accuracy", f"{accuracy([model.predict(t) for t in texts], truth):.0%}")
-    print(
-        print(
-            "  Both only know words they have seen. Embeddings (03.02) and LLMs (Module 04) help."
-        )
-    )
+    print("  Both only know words they have seen. Embeddings (03.02) and LLMs (Module 04) help.")
 
     step(5, "Where deep learning and generative AI fit")
     table(
