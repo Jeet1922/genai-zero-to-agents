@@ -16,7 +16,9 @@ class SentenceTransformerEmbedder:
             st = require("sentence_transformers", "nlp")
             encoder = st.SentenceTransformer(self.model)
         self._encoder = encoder
-        self.dimension = int(self._encoder.get_sentence_embedding_dimension())
+        dim = getattr(self._encoder, "get_embedding_dimension", None)
+        dim = dim or self._encoder.get_sentence_embedding_dimension
+        self.dimension = int(dim())
 
     def embed(self, texts: Sequence[str]) -> list[list[float]]:
         # normalize_embeddings=True makes dot product equal cosine similarity.

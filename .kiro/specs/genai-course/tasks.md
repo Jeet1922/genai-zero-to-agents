@@ -40,7 +40,7 @@ full `make lint test`, Conventional Commit, push.
     - _Requirements: 1.3, 1.4, 1.6_
   - [x] 1.9 `.github/workflows/ci.yml`: lockfile, lint, test, lessons, links (+ weekly schedule)
     - _Requirements: 6.5_
-  - [ ] 1.10 `data/`: created with the first module that uses each dataset (tickets: done in Module 01; corpus: 03; company docs + golden Q&A: 05; SQLite: 10)
+  - [ ] 1.10 `data/`: created with the first module that uses each dataset (tickets: done in Module 01; corpus: done in Module 03 as original text; company docs + golden Q&A: 05; SQLite: 10)
   - [x] 1.11 Root README (pitch, Mermaid path, quickstart ≤ 5 commands, module table skeleton, badge, license, contributing)
     - _Requirements: 1.9_
   - [x] 1.12 CI green; committed and pushed. Repo description/topics and default branch need the owner (token lacks admin scope)
@@ -65,25 +65,25 @@ full `make lint test`, Conventional Commit, push.
   - [x] 3.10 01.10 NumPy and pandas essentials
   - [x] 3.11 Module wrap-up; commit; push
 
-- [ ] 4. Module 02 — AI Foundations
-  - [ ] 4.1 02.01 AI vs. ML vs. DL vs. GenAI
-  - [ ] 4.2 02.02 How machines learn
-  - [ ] 4.3 02.03 First model with scikit-learn
-  - [ ] 4.4 02.04 Neuron and tiny network from scratch in NumPy
-  - [ ] 4.5 02.05 Same network in PyTorch
-  - [ ] 4.6 02.06 Overfitting, splits, metrics
-  - [ ] 4.7 Module wrap-up; commit; push
+- [x] 4. Module 02 — AI Foundations
+  - [x] 4.1 02.01 AI vs. ML vs. DL vs. GenAI
+  - [x] 4.2 02.02 How machines learn
+  - [x] 4.3 02.03 First model with scikit-learn
+  - [x] 4.4 02.04 Neuron and tiny network from scratch in NumPy
+  - [x] 4.5 02.05 Same network in PyTorch
+  - [x] 4.6 02.06 Overfitting, splits, metrics
+  - [x] 4.7 Module wrap-up; commit; push
 
-- [ ] 5. Module 03 — Language Models and Transformers
-  - [ ] 5.1 03.01 Tokenization (BPE from scratch, tiktoken, HF tokenizers)
-  - [ ] 5.2 03.02 Embeddings and cosine similarity
-  - [ ] 5.3 03.03 N-grams to neural LMs
-  - [ ] 5.4 03.04 Attention from scratch
-  - [ ] 5.5 03.05 Transformer architecture end-to-end
-  - [ ] 5.6 03.06 Running a small open model with transformers
-  - [ ] 5.7 03.07 Sampling
-  - [ ] 5.8 03.08 How modern LLMs are trained
-  - [ ] 5.9 Module wrap-up; commit; push
+- [x] 5. Module 03 — Language Models and Transformers
+  - [x] 5.1 03.01 Tokenization (BPE from scratch, tiktoken, HF tokenizers)
+  - [x] 5.2 03.02 Embeddings and cosine similarity
+  - [x] 5.3 03.03 N-grams to neural LMs
+  - [x] 5.4 03.04 Attention from scratch
+  - [x] 5.5 03.05 Transformer architecture end-to-end
+  - [x] 5.6 03.06 Running a small open model with transformers
+  - [x] 5.7 03.07 Sampling
+  - [x] 5.8 03.08 How modern LLMs are trained
+  - [x] 5.9 Module wrap-up; commit; push
 
 - [ ] 6. Module 04 — Working with LLM APIs
   - [ ] 6.1 04.01 Chat completions through one provider abstraction

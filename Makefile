@@ -8,6 +8,8 @@
 # `make setup MODULE=01` installs them on top of what you already have (--inexact).
 GROUPS_00 :=
 GROUPS_01 := python
+GROUPS_02 := python ml
+GROUPS_03 := python ml nlp
 GROUP_FLAGS := $(foreach g,$(GROUPS_$(MODULE)),--group $(g))
 
 help: ## Show available commands
