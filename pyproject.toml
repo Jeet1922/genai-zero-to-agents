@@ -54,7 +54,7 @@ ignore = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"**/exercises.py" = ["ARG001"]
+"**/exercises.py" = ["ARG001", "E501"]
 "**/test_*.py" = ["N802", "N814"]
 
 [tool.mypy]
