@@ -32,7 +32,8 @@ class Recorder:
     """Stands in for an SDK method: records kwargs and returns a canned value."""
 
     def __init__(self, result: Any = None, error: Exception | None = None) -> None:
-        self.result, self.error, self.kwargs = result, error, {}
+        self.result, self.error = result, error
+        self.kwargs: dict[str, Any] = {}
 
     def __call__(self, **kwargs: Any) -> Any:
         self.kwargs = kwargs
@@ -205,7 +206,7 @@ def test_default_provider_is_ollama(monkeypatch: pytest.MonkeyPatch) -> None:
     get_settings.cache_clear()
     from common.config import Settings
 
-    assert Settings(_env_file=None).provider == "ollama"  # type: ignore[call-arg]
+    assert Settings(_env_file=None).provider == "ollama"
 
 
 def test_factory_rejects_unknown_provider() -> None:
