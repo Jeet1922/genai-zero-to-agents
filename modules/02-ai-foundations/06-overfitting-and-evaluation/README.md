@@ -208,4 +208,4 @@ uv run pytest modules/02-ai-foundations/06-overfitting-and-evaluation --target=e
 
 ## Next
 
-03.01 — Text as Numbers: Tokenization (Module 03, coming next)
+[03.01 — Text as Numbers: Tokenization](../../03-language-models/01-tokenization/README.md)

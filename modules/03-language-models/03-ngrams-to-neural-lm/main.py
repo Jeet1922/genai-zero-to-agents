@@ -130,7 +130,7 @@ def main() -> None:
     rng = random.Random(SEED)
     for n in (1, 2, 3):
         model = NGramModel(n).fit(train)
-        show(f"{n}-gram", " ".join(model.generate(["the"], 14, rng)))
+        show(f"{n}-gram", " ".join(model.generate(["a", "tent"], 14, rng)))
 
     step(3, "Perplexity on held-out text (lower is better)")
     rows = []
