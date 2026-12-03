@@ -110,6 +110,12 @@ Output (captured in CI; sampled lines vary with the seed):
   store        2      0.045
   tent         2      0.045
   ...
+[Step 2] Generate text by sampling the next word, again and again
+------------------------------------------------------------------------
+  1-gram                       a tent a . night the rain you to before and , the the , streams
+  2-gram                       a tent . a long trip . seams , so the more carefully you can adjust
+  3-gram                       a tent . a filter removes bacteria and protozoa . boiling kills almost everything . chemical
+
 [Step 3] Perplexity on held-out text (lower is better)
 ------------------------------------------------------------------------
   model   train perplexity  held-out perplexity
@@ -126,8 +132,8 @@ Output (captured in CI; sampled lines vary with the seed):
   neural P(next | the), top 5  [('trail', 0.088), ('tent', 0.046), ('store', 0.042), ('stove', 0.042), ('top', 0.042)]
 ```
 
-Step 2 prints one sampled sentence per model. The 1-gram output is word salad, the 2-gram
-output is locally fluent, and the 3-gram output copies whole phrases from the guide.
+The 1-gram output is word salad, the 2-gram output is fluent for a few words at a time, and the
+3-gram output copies a whole passage from the guide's section on water.
 
 ## Experiment
 
