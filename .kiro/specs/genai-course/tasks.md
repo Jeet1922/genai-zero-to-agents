@@ -40,7 +40,7 @@ full `make lint test`, Conventional Commit, push.
     - _Requirements: 1.3, 1.4, 1.6_
   - [x] 1.9 `.github/workflows/ci.yml`: lockfile, lint, test, lessons, links (+ weekly schedule)
     - _Requirements: 6.5_
-  - [ ] 1.10 `data/`: created with the first module that uses each dataset (tickets: 01.10; corpus: 03; company docs + golden Q&A: 05; SQLite: 10)
+  - [ ] 1.10 `data/`: created with the first module that uses each dataset (tickets: done in Module 01; corpus: 03; company docs + golden Q&A: 05; SQLite: 10)
   - [x] 1.11 Root README (pitch, Mermaid path, quickstart ≤ 5 commands, module table skeleton, badge, license, contributing)
     - _Requirements: 1.9_
   - [x] 1.12 CI green; committed and pushed. Repo description/topics and default branch need the owner (token lacks admin scope)
@@ -52,18 +52,18 @@ full `make lint test`, Conventional Commit, push.
   - [x] 2.3 00.03 Verifying setup (doctor walkthrough)
   - [x] 2.4 Module wrap-up; commit `feat(module-00): ...`; push
 
-- [ ] 3. Module 01 — Python for Experienced Developers
-  - [ ] 3.1 01.01 Python's mental model
-  - [ ] 3.2 01.02 Data structures, comprehensions, iterators, generators
-  - [ ] 3.3 01.03 Functions, closures, decorators, context managers
-  - [ ] 3.4 01.04 Classes, dataclasses, Protocols, type hints, mypy
-  - [ ] 3.5 01.05 Pydantic
-  - [ ] 3.6 01.06 Packaging, modules, pyproject, uv, venvs
-  - [ ] 3.7 01.07 asyncio and concurrency, the GIL in practice
-  - [ ] 3.8 01.08 Testing with pytest
-  - [ ] 3.9 01.09 httpx and FastAPI basics
-  - [ ] 3.10 01.10 NumPy and pandas essentials
-  - [ ] 3.11 Module wrap-up; commit; push
+- [x] 3. Module 01 — Python for Experienced Developers
+  - [x] 3.1 01.01 Python's mental model
+  - [x] 3.2 01.02 Data structures, comprehensions, iterators, generators
+  - [x] 3.3 01.03 Functions, closures, decorators, context managers
+  - [x] 3.4 01.04 Classes, dataclasses, Protocols, type hints, mypy
+  - [x] 3.5 01.05 Pydantic
+  - [x] 3.6 01.06 Packaging, modules, pyproject, uv, venvs
+  - [x] 3.7 01.07 asyncio and concurrency, the GIL in practice
+  - [x] 3.8 01.08 Testing with pytest
+  - [x] 3.9 01.09 httpx2 and FastAPI basics (httpx2 replaces httpx; see lesson version note)
+  - [x] 3.10 01.10 NumPy and pandas essentials
+  - [x] 3.11 Module wrap-up; commit; push
 
 - [ ] 4. Module 02 — AI Foundations
   - [ ] 4.1 02.01 AI vs. ML vs. DL vs. GenAI

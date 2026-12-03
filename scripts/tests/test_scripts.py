@@ -16,8 +16,8 @@ def test_python_version_check() -> None:
 
 def test_core_packages_check() -> None:
     assert doctor.check_core_packages(lambda name: True).status == "PASS"
-    result = doctor.check_core_packages(lambda name: name != "httpx")
-    assert result.status == "FAIL" and "httpx" in result.detail
+    result = doctor.check_core_packages(lambda name: name != "httpx2")
+    assert result.status == "FAIL" and "httpx2" in result.detail
 
 
 def test_missing_groups_are_warnings_not_failures() -> None:

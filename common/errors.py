@@ -8,6 +8,7 @@ import importlib
 import sys
 from collections.abc import Callable
 from types import ModuleType
+from typing import NoReturn
 
 
 class SetupError(Exception):
@@ -26,8 +27,21 @@ def require(module_name: str, group: str) -> ModuleType:
     except ImportError as exc:
         raise SetupError(
             problem=f"The package '{module_name}' is not installed.",
-            fix=f"Install this module's dependencies with: uv sync --group {group}",
+            fix=f"Install this module's dependencies with: uv sync --inexact --group {group}",
         ) from exc
+
+
+def exit_missing(exc: ImportError, group: str) -> NoReturn:
+    """For module-level imports of optional packages: print the fix and exit, no stack trace.
+
+    try:
+        import numpy as np
+    except ImportError as exc:
+        exit_missing(exc, "python")
+    """
+    print(f"\nSetup problem: the package '{exc.name}' is not installed.", file=sys.stderr)
+    print(f"How to fix it: uv sync --inexact --group {group}", file=sys.stderr)
+    sys.exit(2)
 
 
 def run_main(main: Callable[[], None]) -> None:

@@ -27,7 +27,7 @@ from typing import Literal
 REPO_ROOT = Path(__file__).resolve().parent.parent
 Status = Literal["PASS", "WARN", "FAIL"]
 
-CORE_PACKAGES = ["pydantic", "pydantic_settings", "httpx", "dotenv"]
+CORE_PACKAGES = ["pydantic", "pydantic_settings", "httpx2", "dotenv"]
 
 # Dependency group -> (modules that need it, import names that prove it is installed).
 GROUPS: dict[str, tuple[str, list[str]]] = {
