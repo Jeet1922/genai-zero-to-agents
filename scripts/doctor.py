@@ -39,8 +39,8 @@ GROUPS: dict[str, tuple[str, list[str]]] = {
     "rag": ("06", ["pypdf", "bs4"]),
     "agents": ("07-09", ["langgraph"]),
     "mcp": ("10", ["mcp"]),
-    "a2a": ("11", ["a2a"]),
-    "ops": ("12, 14", ["opentelemetry"]),
+    "a2a": ("11", ["a2a.client"]),
+    "ops": ("12, 14", ["opentelemetry.sdk"]),
     "finetune": ("13", ["peft", "datasets"]),
 }
 
