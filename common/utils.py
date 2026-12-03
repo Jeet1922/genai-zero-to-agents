@@ -34,7 +34,7 @@ def table(headers: Sequence[str], rows: Sequence[Sequence[object]]) -> None:
     cells = [[str(h) for h in headers], *[[str(c) for c in row] for row in rows]]
     widths = [max(len(row[i]) for row in cells) for i in range(len(headers))]
     for index, row in enumerate(cells):
-        print("  " + "  ".join(cell.ljust(widths[i]) for i, cell in enumerate(row)))
+        print(("  " + "  ".join(cell.ljust(widths[i]) for i, cell in enumerate(row))).rstrip())
         if index == 0:
             print("  " + "  ".join("-" * w for w in widths))
 
