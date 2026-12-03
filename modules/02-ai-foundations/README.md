@@ -35,4 +35,4 @@ By the end of this module you will be able to:
 
 ## Next module
 
-Module 03 — Language Models and Transformers.
+[Module 03 — Language Models and Transformers](../03-language-models/README.md)

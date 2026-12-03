@@ -66,7 +66,7 @@ No `make` (for example on Windows)? Every Makefile target is a one-line `uv` com
 | 00 | [Orientation & Environment](modules/00-orientation/README.md) | A working environment and a passing `make doctor` | 1 h | Local | Available |
 | 01 | [Python for Experienced Developers](modules/01-python-for-developers/README.md) | A ticket-processing toolkit: Pydantic models, async HTTP client, FastAPI service, tests | 10 h | Local | Available |
 | 02 | [What Is AI? Foundations](modules/02-ai-foundations/README.md) | A neural network from scratch in NumPy, then in PyTorch | 8 h | Local | Available |
-| 03 | Language Models and Transformers | A BPE tokenizer, attention, and a Transformer block from scratch | 10 h | Local | Planned |
+| 03 | [Language Models and Transformers](modules/03-language-models/README.md) | A BPE tokenizer, attention, and a Transformer block from scratch | 10 h | Local | Available |
 | 04 | Working with LLM APIs | One provider interface over Ollama, OpenAI, and Anthropic, with structured output and retries | 7 h | Local (cloud optional) | Planned |
 | 05 | Embeddings and Vector Search | Brute-force, HNSW, and hybrid (BM25 + vector) search | 5 h | Local (+ Docker for pgvector) | Planned |
 | 06 | Retrieval-Augmented Generation | A RAG pipeline by hand, measured, then rebuilt with a framework | 10 h | Local | Planned |
