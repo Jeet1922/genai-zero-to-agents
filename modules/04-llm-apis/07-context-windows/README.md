@@ -161,7 +161,7 @@ uv run pytest modules/04-llm-apis/07-context-windows --target=exercises
 ## Go Deeper
 
 - 📄 **Lost in the Middle: How Language Models Use Long Contexts**, Liu et al., 2023 (Intermediate). The study behind position effects. [arxiv.org](https://arxiv.org/abs/2307.03172)
-- 🛠 **Ollama FAQ: How can I specify the context window size?**, Ollama (Beginner). Setting `num_ctx` for local models. [github.com](https://github.com/ollama/ollama/blob/main/docs/faq.md)
+- 🛠 **Ollama FAQ: How can I specify the context window size?**, Ollama (Beginner). Setting `num_ctx` for local models. [docs.ollama.com](https://docs.ollama.com/faq)
 - 📄 **Effective context engineering for AI agents**, Anthropic (Intermediate). Practical strategies for deciding what goes into the window. [anthropic.com](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
 
 ## Next
