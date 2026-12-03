@@ -24,6 +24,8 @@ HOURS_PER_WEEK = 6  # change this to your own budget
 
 # A module table row looks like: | 06 | Retrieval-Augmented Generation | ... | 10 h | ... |
 ROW = re.compile(r"^\|\s*(\d{2})\s*\|\s*([^|]+?)\s*\|[^|]*\|\s*([\d.]+)\s*h\s*\|")
+# Titles of published modules are Markdown links: [Title](path). Keep only the text.
+LINK = re.compile(r"\[([^\]]+)\]\([^)]*\)")
 
 
 @dataclass(frozen=True)
@@ -39,7 +41,7 @@ def read_module_table(readme: Path = README) -> list[Module]:
     for line in readme.read_text(encoding="utf-8").splitlines():
         if match := ROW.match(line):
             number, title, hours = match.groups()
-            modules.append(Module(number, title, float(hours)))
+            modules.append(Module(number, LINK.sub(r"\1", title), float(hours)))
     return modules
 
 

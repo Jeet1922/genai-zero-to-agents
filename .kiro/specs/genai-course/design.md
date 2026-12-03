@@ -365,23 +365,40 @@ with milestone guides `modules/15-capstone/NN-milestone-*/README.md`.
 
 ## 8. Environment constraints and verification plan
 
-The current build sandbox has **no access to PyPI, Hugging Face, or Ollama model downloads**
-(network mode: integrations only; GitHub access works). Consequences:
+The build sandbox has **no access to PyPI, Hugging Face, or Ollama downloads** (network mode:
+integrations only). It can reach GitHub (git push and the REST API, including Actions job logs).
+Verification therefore runs on **GitHub Actions**, which has full internet access:
 
-- `uv lock` / `uv sync` cannot resolve third-party packages here, so `uv.lock` cannot be generated
-  and most `main.py` files cannot be executed in this sandbox.
-- Only stdlib code plus the preinstalled `pytest`, `ruff`, and `mypy` can run.
+| Need | Where it runs |
+|---|---|
+| `uv.lock` | CI `lockfile` job runs `uv lock` on feature branches and commits the result |
+| Lint, mypy, structure, language checks | CI `lint` job (ruff and stdlib-only checks also run in the sandbox) |
+| Offline tests | CI `test` job (`uv sync --all-groups`, `uv run pytest`) |
+| Executing every `main.py` | CI `lessons` job (`scripts/run_lessons.py`); its log is read back with `gh api .../actions/jobs/<id>/logs` and pasted into "Run It" |
+| Model-backed lessons (Module 04 on) | CI `lessons` job installs Ollama and pulls the course model before running lessons |
+| External links | CI `links` job (`scripts/check_links.py`); non-blocking, plus a weekly schedule |
 
-The Definition of Done requires real execution, so lessons cannot be marked complete in this
-environment. Options are listed in the approval request; the recommended option is to run the
-build in a session with internet access (or a package mirror), where every task's verification
-step runs as specified.
+A lesson task is checked off only after all of these are green for the commit that adds it.
+
+**Deviations from the original plan (recorded here so the spec stays accurate):**
+
+- Version pinning: `pyproject.toml` uses lower bounds with a major-version cap; `uv.lock` holds
+  the exact pins. Exact `==` pins in `pyproject.toml` would have to be guessed without PyPI access.
+- Dependency groups are added to `pyproject.toml` when the module that needs them is built,
+  not all up front, so each lock change is small and reviewable.
+- Sample data (`data/`) is created with the first module that uses it, not in the skeleton task.
+- Provider modules are named `ollama_provider.py`, `openai_provider.py`, `anthropic_provider.py`
+  to avoid confusion with the SDK package names.
+- Output helpers print plain text (no `rich`), so CI logs and README samples match exactly.
+- `ruff format` also formats Python code blocks inside Markdown files.
+- The repository default branch is `spec` because it was the first branch pushed; changing it
+  to `main` needs the owner (Settings → General → Default branch). The token used here cannot.
 
 ## 9. Risks
 
 | Risk | Mitigation |
 |---|---|
-| Fast-moving APIs (MCP SDK v2, A2A SDK 1.x, LangGraph, agent frameworks) break lessons | Exact pins + lockfile; version line in every README; integration tests to run on upgrade; final report lists sensitive lessons. |
+| Fast-moving APIs (MCP SDK v2, A2A SDK 1.x, LangGraph, agent frameworks) break lessons | Lockfile pins; version line in every README; integration tests to run on upgrade; final report lists sensitive lessons. |
 | Small local models are weak at tool calling and JSON | Pick a model with native tool support; bounded retries; README states expected failure rate; cloud switch documented. |
 | Torch/CUDA install size and platform issues | CPU index by default; troubleshooting page; Module 02/03 groups isolated. |
 | Non-determinism makes "expected output" drift | Fixed seeds and `temperature=0` where possible; README says which lines vary. |

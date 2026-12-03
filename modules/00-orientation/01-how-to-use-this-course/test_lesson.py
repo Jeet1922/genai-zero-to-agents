@@ -8,6 +8,7 @@ def test_module_table_is_complete(lesson):
     modules = main.read_module_table()
     assert [m.number for m in modules] == [f"{n:02d}" for n in range(16)]
     assert all(m.hours > 0 for m in modules)
+    assert all("](" not in m.title for m in modules)
 
 
 def test_main_prints_each_step(lesson, capsys):
