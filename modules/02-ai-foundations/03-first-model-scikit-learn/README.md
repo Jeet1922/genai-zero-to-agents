@@ -189,7 +189,7 @@ uv run pytest modules/02-ai-foundations/03-first-model-scikit-learn --target=exe
 ## Go Deeper
 
 - 🛠 **scikit-learn: Getting Started**, scikit-learn documentation (Beginner). The fit/predict API, pipelines, and model evaluation in one page. [scikit-learn.org](https://scikit-learn.org/stable/getting_started.html)
-- 🛠 **scikit-learn: Working With Text Data**, scikit-learn documentation (Intermediate). A full text-classification walkthrough with TF-IDF. [scikit-learn.org](https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
+- 🛠 **scikit-learn: Text feature extraction**, scikit-learn documentation (Intermediate). Bag-of-words, n-grams, and TF-IDF weighting explained in detail. [scikit-learn.org](https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction)
 - 🛠 **scikit-learn: Common pitfalls and recommended practices**, scikit-learn documentation (Intermediate). Data leakage and inconsistent preprocessing, with examples. [scikit-learn.org](https://scikit-learn.org/stable/common_pitfalls.html)
 - 📘 **An Introduction to Statistical Learning (with Applications in Python)**, James, Witten, Hastie, Tibshirani, Taylor (Intermediate). The standard textbook for linear and logistic regression; free PDF. [statlearning.com](https://www.statlearning.com/)
 
