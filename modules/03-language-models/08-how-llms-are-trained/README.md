@@ -213,4 +213,4 @@ uv run pytest modules/03-language-models/08-how-llms-are-trained --target=exerci
 
 ## Next
 
-04.01 — Chat Completions Through One Provider Abstraction (Module 04, coming next)
+[04.01 — Chat Completions Through One Provider Abstraction](../../04-llm-apis/01-chat-completions/README.md)

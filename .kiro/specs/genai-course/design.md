@@ -375,7 +375,7 @@ Verification therefore runs on **GitHub Actions**, which has full internet acces
 | Lint, mypy, structure, language checks | CI `lint` job (ruff and stdlib-only checks also run in the sandbox) |
 | Offline tests | CI `test` job (`uv sync --all-groups`, `uv run pytest`) |
 | Executing every `main.py` | CI `lessons` job (`scripts/run_lessons.py`); its log is read back with `gh api .../actions/jobs/<id>/logs` and pasted into "Run It" |
-| Model-backed lessons (Module 04 on) | CI `lessons` job installs Ollama and pulls the course model before running lessons |
+| Model-backed lessons (Module 04 on) | CI `lessons` job installs Ollama and pulls `qwen2.5:1.5b` (smaller than the 3B course default so every lesson finishes on a 4-core runner); READMEs say which model produced each sample |
 | External links | CI `links` job (`scripts/check_links.py`); non-blocking, plus a weekly schedule |
 
 A lesson task is checked off only after all of these are green for the commit that adds it.
