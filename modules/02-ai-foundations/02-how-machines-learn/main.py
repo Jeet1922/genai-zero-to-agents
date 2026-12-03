@@ -45,7 +45,8 @@ def train(
     for epoch in range(epochs + 1):
         pred = x @ w + b  # forward pass: the model's current guesses
         error = pred - y
-        loss = float(np.mean(error**2))
+        with np.errstate(over="ignore", invalid="ignore"):  # a diverging run overflows to inf
+            loss = float(np.mean(error**2))
         if log_every and epoch % log_every == 0:
             history.append((epoch, loss))
         if not np.isfinite(loss):

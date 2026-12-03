@@ -23,7 +23,7 @@ def fit_line(
         loss = float(np.mean((w * x + b - y) ** 2))
         if not np.isfinite(loss):
             raise ValueError("diverged")
-        if previous - loss < tol:
+        if 0 <= previous - loss < tol:  # a rising loss is not convergence
             return w, b, epoch
         previous = loss
     return w, b, epochs

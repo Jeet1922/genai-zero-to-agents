@@ -31,6 +31,24 @@ RULES = {
 }
 
 
+# Messages written in words the dataset never uses. The 500 course tickets come from templates,
+# so both approaches score perfectly on them; real customers are less predictable.
+NEW_PHRASING = [
+    ("The box never showed up and it has been two weeks", "shipping"),
+    ("Courier left my parcel at the wrong house", "shipping"),
+    ("You billed me two times for one jacket", "billing"),
+    ("Why is there an extra $40 on my statement?", "billing"),
+    ("The stove valve is spewing gas", "product_defect"),
+    ("Tent pole cracked on the second night", "product_defect"),
+    ("I want my money back, sending the pack back", "returns"),
+    ("Can I swap these boots for a larger pair?", "returns"),
+    ("I forgot my login and the reset email never arrives", "account"),
+    ("Please erase everything you store about me", "account"),
+    ("Is the jacket roomy enough to layer a fleece under it?", "sizing"),
+    ("Do these run small? I'm a 10.5 usually", "sizing"),
+]
+
+
 def load_split() -> tuple[list[Ticket], list[Ticket]]:
     """Deterministic 80/20 split: tickets whose number ends in 0 or 5 are held out for testing."""
     with (DATA_DIR / "support_tickets.csv").open(newline="", encoding="utf-8") as f:
@@ -123,7 +141,29 @@ def main() -> None:
         [[c, ", ".join(model.top_words(c))] for c in sorted(RULES)],
     )
 
-    step(4, "Where deep learning and generative AI fit")
+    step(4, "New phrasing: does either approach generalize?")
+    texts = [t.lower() for t, _ in NEW_PHRASING]
+    truth = [label for _, label in NEW_PHRASING]
+    rows = []
+    for (text, label), r, m in zip(
+        NEW_PHRASING,
+        [rule_classify(t) for t in texts],
+        [model.predict(t) for t in texts],
+        strict=True,
+    ):
+        rows.append(
+            [text[:44], label, r if r == label else f"{r} (x)", m if m == label else f"{m} (x)"]
+        )
+    table(["message", "truth", "rules", "learned"], rows)
+    show("rules accuracy", f"{accuracy([rule_classify(t) for t in texts], truth):.0%}")
+    show("learned accuracy", f"{accuracy([model.predict(t) for t in texts], truth):.0%}")
+    print(
+        print(
+            "  Both only know words they have seen. Embeddings (03.02) and LLMs (Module 04) help."
+        )
+    )
+
+    step(5, "Where deep learning and generative AI fit")
     table(
         ["approach", "who writes the logic", "output", "this course"],
         [

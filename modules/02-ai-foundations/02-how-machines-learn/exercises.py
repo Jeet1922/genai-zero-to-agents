@@ -27,7 +27,7 @@ def fit_line(
     x: np.ndarray, y: np.ndarray, lr: float = 0.01, epochs: int = 5000, tol: float = 1e-10
 ) -> tuple[float, float, int]:
     """Gradient descent from w = b = 0 using mse_gradients. Stop early when the loss improves
-    by less than `tol` between two epochs. Return (w, b, epochs_run).
+    by less than `tol` between two epochs (a loss that goes UP is not convergence). Return (w, b, epochs_run).
     Raise ValueError("diverged") if the loss becomes inf or nan.
     """
     raise NotImplementedError("TODO: exercise 3")

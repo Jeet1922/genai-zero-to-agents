@@ -23,7 +23,7 @@ def test_learned_model_beats_rules(lesson):
 
 def test_main_runs(lesson, capsys):
     lesson("main.py").main()
-    assert "[Step 4]" in capsys.readouterr().out
+    assert "[Step 5]" in capsys.readouterr().out
 
 
 @pytest.mark.parametrize(
