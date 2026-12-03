@@ -8,9 +8,12 @@ inclusion: always
 
 - Python **3.12** (pinned in `.python-version`). `requires-python = ">=3.12,<3.13"`.
 - Package management: **uv**. One uv project at the repo root. `uv.lock` is committed.
-- Dependencies are pinned (exact `==` pins for fast-moving AI libraries, compatible `~=` pins are
-  acceptable for stable utilities) and split into **dependency groups** so a learner only downloads
+- Dependencies are declared with a lower bound and a next-major cap in `pyproject.toml`; `uv.lock`
+  pins every exact version. They are split into **dependency groups** so a learner only downloads
   what the current module needs. A Module 01 learner must never download PyTorch.
+- Core packages (pydantic, pydantic-settings, httpx, python-dotenv) are `[project].dependencies`,
+  installed by plain `uv sync`. Groups are added to `pyproject.toml` when their module is built.
+- Read exact versions for README "Library versions" lines from `uv.lock`.
 - Lint and format: `ruff check` and `ruff format`. Type checking: `mypy` (strict on `common/`).
 - Tests: `pytest`. CI: GitHub Actions running ruff, mypy, and pytest on every push and PR.
 - Docker / docker-compose only where needed: pgvector, observability, remote MCP, capstone.
@@ -33,7 +36,8 @@ inclusion: always
 | `ops`        | 12, 14          | opentelemetry-sdk, langfuse or arize-phoenix, sse-starlette |
 | `finetune`   | 13              | peft, trl, accelerate, datasets (bitsandbytes documented as GPU-only) |
 
-`make setup MODULE=05` (or `uv sync --group <name>`) installs only what is needed.
+`make setup MODULE=05` (or `uv sync --inexact --group <name>`) installs what that module needs
+without removing earlier groups.
 
 ## Version policy
 
