@@ -22,8 +22,10 @@ genai-zero-to-agents/
 ├── .kiro/specs/genai-course/    # requirements.md, design.md, tasks.md
 ├── common/
 │   ├── __init__.py
-│   ├── llm/                     # base.py (Protocols, message types), ollama.py, openai.py,
-│   │                            # anthropic.py, fake.py, factory.py
+│   ├── llm/                     # base.py (Protocols, message types), ollama_provider.py,
+│   │                            # openai_provider.py, anthropic_provider.py, fake.py,
+│   │                            # structured.py, embeddings.py, factory.py
+│   ├── tests/                   # unit tests for common/
 │   ├── config.py                # Settings via pydantic-settings
 │   ├── errors.py                # SetupError and friendly-exit helper
 │   └── utils.py                 # step(), console output helpers, timing
@@ -53,7 +55,11 @@ genai-zero-to-agents/
 │   └── ... through 15-capstone/
 └── scripts/
     ├── doctor.py                # Environment checker
-    └── check_links.py           # Validates all external links in Markdown
+    ├── check_links.py           # Validates all links in Markdown
+    ├── check_structure.py       # Lesson files and README template
+    ├── check_language_mentions.py
+    ├── run_lessons.py           # Executes main.py files (used by CI)
+    └── tests/
 ```
 
 ## Naming rules

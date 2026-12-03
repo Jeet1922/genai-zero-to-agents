@@ -1,0 +1,501 @@
+ticket_id,created_at,channel,customer_tier,category,priority,subject,body,first_response_minutes,resolved,satisfaction
+T-10001,2026-10-01T08:14,chat,standard,returns,low,Return request for Harbor Rain Shell,The Harbor Rain Shell from order HP-207604 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,325,false,
+T-10002,2026-10-01T08:39,email,standard,returns,low,Refund not received,"I returned order HP-826452 17 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",623,true,5
+T-10003,2026-10-01T09:19,email,standard,billing,medium,Invoice needed for my company,Can you send an invoice with our company name for order HP-313456? Our finance team needs it for reimbursement.,200,true,
+T-10004,2026-10-01T10:11,chat,plus,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,174,true,
+T-10005,2026-10-01T16:41,email,plus,shipping,medium,Tracking hasn't updated,Tracking for HP-621617 has not moved in 15 days. It is stuck at the FedEx facility.,323,true,
+T-10006,2026-10-01T17:48,email,standard,shipping,medium,Package marked delivered but not here,UPS says order HP-477127 was delivered yesterday in Austin but there is nothing at my door. I checked with neighbors.,229,true,
+T-10007,2026-10-01T21:41,email,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,244,false,
+T-10008,2026-10-01T21:48,chat,standard,shipping,high,Package marked delivered but not here,UPS says order HP-749804 was delivered yesterday in Denver but there is nothing at my door. I checked with neighbors.,8,true,
+T-10009,2026-10-01T21:59,email,standard,sizing,low,Torso length for Cascade Water Filter,My torso is 19 inches. Which size of the Cascade Water Filter should I get?,197,true,4
+T-10010,2026-10-02T01:28,chat,standard,returns,low,Return window question,I bought the Ember Camp Stove 19 days ago. Is it still within the return window?,26,true,5
+T-10011,2026-10-02T03:18,email,plus,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,373,true,
+T-10012,2026-10-02T08:44,chat,standard,product_defect,high,Seam leaking,My Pine Merino Base Layer leaked through the seams in light rain on day 18 of my trip. Is this covered by warranty?,48,true,
+T-10013,2026-10-02T11:51,phone,standard,returns,low,Return window question,I bought the TrailRunner GTX Shoes 20 days ago. Is it still within the return window?,25,true,4
+T-10014,2026-10-02T12:06,chat,standard,shipping,medium,Package marked delivered but not here,FedEx says order HP-852838 was delivered yesterday in Boise but there is nothing at my door. I checked with neighbors.,87,true,
+T-10015,2026-10-02T13:01,email,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,352,true,3
+T-10016,2026-10-02T18:30,chat,standard,product_defect,high,Warranty claim,One of my TrailRunner GTX Shoes snapped at the lower section after 9 months. I'd like to file a warranty claim.,12,true,
+T-10017,2026-10-02T21:42,chat,standard,returns,low,Return window question,I bought the Harbor Rain Shell 20 days ago. Is it still within the return window?,111,true,
+T-10018,2026-10-02T21:51,phone,standard,shipping,medium,Wrong address on order,I just noticed order HP-597872 is going to my old address in Duluth. Can you change it before it ships?,23,true,
+T-10019,2026-10-03T03:59,chat,standard,returns,low,How do I exchange for a different size,I need to exchange the Alpine Trekking Poles for one size up. Order HP-750912. Do I need a return label?,231,true,4
+T-10020,2026-10-03T09:00,phone,standard,shipping,medium,Package marked delivered but not here,FedEx says order HP-334225 was delivered yesterday in Boise but there is nothing at my door. I checked with neighbors.,17,true,4
+T-10021,2026-10-03T14:40,email,standard,shipping,high,Wrong address on order,I just noticed order HP-557807 is going to my old address in Duluth. Can you change it before it ships?,241,true,
+T-10022,2026-10-03T15:06,email,plus,sizing,low,Torso length for Alpine Trekking Poles,My torso is 19 inches. Which size of the Alpine Trekking Poles should I get?,699,true,4
+T-10023,2026-10-03T15:37,chat,plus,product_defect,urgent,Safety issue with Cascade Water Filter,The Cascade Water Filter has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,1,true,
+T-10024,2026-10-03T20:20,email,standard,billing,low,Price dropped after I bought,The Ember Camp Stove went on sale 6 days after I bought it. Do you offer price adjustments?,486,true,
+T-10025,2026-10-03T20:40,chat,plus,shipping,medium,Wrong address on order,I just noticed order HP-424414 is going to my old address in Denver. Can you change it before it ships?,126,true,3
+T-10026,2026-10-03T21:59,email,standard,billing,high,Price dropped after I bought,The Basecamp Down Jacket went on sale 2 days after I bought it. Do you offer price adjustments?,199,true,3
+T-10027,2026-10-04T03:54,web_form,standard,product_defect,high,Seam leaking,My TrailRunner GTX Shoes leaked through the seams in light rain on day 7 of my trip. Is this covered by warranty?,201,true,4
+T-10028,2026-10-04T04:21,chat,standard,returns,low,Refund not received,"I returned order HP-893626 12 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",98,true,3
+T-10029,2026-10-04T09:04,web_form,standard,returns,medium,Refund not received,"I returned order HP-408670 15 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",322,true,4
+T-10030,2026-10-04T14:04,chat,plus,returns,low,How do I exchange for a different size,I need to exchange the Ridgeline 2P Tent for one size up. Order HP-157139. Do I need a return label?,120,true,4
+T-10031,2026-10-04T14:29,web_form,standard,returns,low,How do I exchange for a different size,I need to exchange the Drift 20F Sleeping Bag for one size up. Order HP-504510. Do I need a return label?,689,true,4
+T-10032,2026-10-04T22:53,chat,plus,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,95,true,3
+T-10033,2026-10-05T05:07,email,plus,returns,low,Return request for Ember Camp Stove,The Ember Camp Stove from order HP-652474 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,351,true,
+T-10034,2026-10-05T05:21,email,standard,shipping,high,Need it before my trip,My Drift 20F Sleeping Bag (order HP-265672) is still in transit and I leave for a backpacking trip in 17 days. Can you expedite or send a replacement?,67,true,4
+T-10035,2026-10-05T07:18,email,standard,sizing,low,Will the TrailRunner GTX Shoes fit wide feet?,I have wide feet and most shoes are tight. Does the TrailRunner GTX Shoes come in wide?,1164,true,4
+T-10036,2026-10-05T15:50,chat,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,19,true,
+T-10037,2026-10-05T16:26,email,standard,account,low,Rewards points missing,My rewards points from order HP-459771 never showed up. I should have about 150 points.,845,true,
+T-10038,2026-10-05T23:26,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-831106 has not moved in 8 days. It is stuck at the USPS facility.,1021,true,
+T-10039,2026-10-06T01:25,phone,standard,returns,low,Refund not received,"I returned order HP-936426 20 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",45,true,
+T-10040,2026-10-06T02:02,email,standard,billing,medium,Invoice needed for my company,Can you send an invoice with our company name for order HP-847106? Our finance team needs it for reimbursement.,540,true,2
+T-10041,2026-10-06T04:25,phone,standard,product_defect,high,Harbor Rain Shell broke on first use,The zipper on my Harbor Rain Shell split the first time I used it. Order HP-543325. This is really disappointing.,30,true,5
+T-10042,2026-10-06T04:47,web_form,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,414,true,4
+T-10043,2026-10-06T08:00,email,pro,returns,medium,Return request for Harbor Rain Shell,The Harbor Rain Shell from order HP-963636 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,497,true,
+T-10044,2026-10-06T09:04,email,standard,shipping,high,Need it before my trip,My Pine Merino Base Layer (order HP-345827) is still in transit and I leave for a backpacking trip in 11 days. Can you expedite or send a replacement?,123,true,4
+T-10045,2026-10-06T11:26,email,standard,product_defect,high,Seam leaking,My Alpine Trekking Poles leaked through the seams in light rain on day 11 of my trip. Is this covered by warranty?,34,true,3
+T-10046,2026-10-06T19:30,chat,standard,billing,medium,Price dropped after I bought,The TrailRunner GTX Shoes went on sale 20 days after I bought it. Do you offer price adjustments?,62,false,
+T-10047,2026-10-06T19:48,email,standard,product_defect,high,Drift 20F Sleeping Bag broke on first use,The zipper on my Drift 20F Sleeping Bag split the first time I used it. Order HP-619799. This is really disappointing.,45,true,4
+T-10048,2026-10-06T23:33,email,standard,returns,low,Return request for Drift 20F Sleeping Bag,The Drift 20F Sleeping Bag from order HP-649128 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,395,true,
+T-10049,2026-10-07T04:12,email,standard,product_defect,urgent,Safety issue with Ember Camp Stove,The Ember Camp Stove has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,29,true,
+T-10050,2026-10-07T08:19,web_form,plus,product_defect,high,Summit 45L Pack broke on first use,The zipper on my Summit 45L Pack split the first time I used it. Order HP-722572. This is really disappointing.,190,true,4
+T-10051,2026-10-07T08:53,web_form,plus,product_defect,high,Arrived damaged,The Basecamp Down Jacket from order HP-252197 arrived with a torn panel. The box was crushed too.,87,true,
+T-10052,2026-10-07T09:05,web_form,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-556100 has not moved in 21 days. It is stuck at the UPS facility.,126,true,5
+T-10053,2026-10-07T10:47,chat,standard,shipping,medium,Wrong address on order,I just noticed order HP-479152 is going to my old address in Duluth. Can you change it before it ships?,77,true,4
+T-10054,2026-10-07T15:46,email,plus,account,low,Can't log in,I keep getting 'invalid password' even after resetting it twice. I need to see my order history.,327,true,4
+T-10055,2026-10-07T19:56,web_form,standard,returns,low,Return request for Cascade Water Filter,The Cascade Water Filter from order HP-389438 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,1842,true,5
+T-10056,2026-10-08T10:08,phone,plus,sizing,low,Sizing advice for TrailRunner GTX Shoes,I'm usually a medium but between sizes. How does the TrailRunner GTX Shoes run? I want room for a base layer.,84,true,5
+T-10057,2026-10-08T10:19,chat,standard,sizing,medium,Torso length for Summit 45L Pack,My torso is 19 inches. Which size of the Summit 45L Pack should I get?,44,true,
+T-10058,2026-10-08T11:24,email,standard,account,low,Rewards points missing,My rewards points from order HP-719275 never showed up. I should have about 150 points.,639,true,
+T-10059,2026-10-08T12:04,chat,standard,shipping,medium,Package marked delivered but not here,UPS says order HP-404861 was delivered yesterday in Duluth but there is nothing at my door. I checked with neighbors.,141,true,3
+T-10060,2026-10-08T16:26,phone,standard,returns,low,Refund not received,"I returned order HP-745007 3 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",90,true,
+T-10061,2026-10-08T16:32,web_form,standard,sizing,medium,Will the Ember Camp Stove fit wide feet?,I have wide feet and most shoes are tight. Does the Ember Camp Stove come in wide?,292,true,
+T-10062,2026-10-08T19:25,chat,standard,product_defect,high,Seam leaking,My Drift 20F Sleeping Bag leaked through the seams in light rain on day 20 of my trip. Is this covered by warranty?,13,true,3
+T-10063,2026-10-08T19:38,email,plus,shipping,medium,Where is my order HP-464300?,I ordered the Ember Camp Stove 19 days ago and tracking still says label created. Can you tell me when it will ship?,455,true,4
+T-10064,2026-10-08T20:45,chat,plus,shipping,medium,Where is my order HP-838116?,I ordered the Alpine Trekking Poles 3 days ago and tracking still says label created. Can you tell me when it will ship?,36,true,
+T-10065,2026-10-09T01:43,chat,standard,sizing,low,Sizing advice for TrailRunner GTX Shoes,I'm usually a medium but between sizes. How does the TrailRunner GTX Shoes run? I want room for a base layer.,19,true,3
+T-10066,2026-10-09T02:39,email,standard,shipping,medium,Where is my order HP-653928?,I ordered the Pine Merino Base Layer 3 days ago and tracking still says label created. Can you tell me when it will ship?,210,true,3
+T-10067,2026-10-09T11:15,chat,standard,shipping,high,Where is my order HP-773844?,I ordered the TrailRunner GTX Shoes 14 days ago and tracking still says label created. Can you tell me when it will ship?,27,true,
+T-10068,2026-10-09T12:30,chat,standard,returns,low,Return request for Ridgeline 2P Tent,The Ridgeline 2P Tent from order HP-535407 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,150,true,
+T-10069,2026-10-09T13:09,chat,standard,sizing,low,Torso length for TrailRunner GTX Shoes,My torso is 19 inches. Which size of the TrailRunner GTX Shoes should I get?,143,true,5
+T-10070,2026-10-09T16:07,chat,standard,product_defect,urgent,Warranty claim,One of my Cascade Water Filter snapped at the lower section after 4 months. I'd like to file a warranty claim.,20,true,4
+T-10071,2026-10-09T17:11,email,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,406,false,
+T-10072,2026-10-09T19:28,web_form,standard,account,low,Delete my account and data,Please delete my account and all personal data you hold about me.,507,true,2
+T-10073,2026-10-09T23:15,email,standard,billing,medium,Price dropped after I bought,The Summit 45L Pack went on sale 9 days after I bought it. Do you offer price adjustments?,342,true,
+T-10074,2026-10-10T02:12,email,pro,returns,medium,Refund not received,"I returned order HP-971206 20 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",291,true,4
+T-10075,2026-10-10T02:32,chat,pro,sizing,medium,Sizing advice for Harbor Rain Shell,I'm usually a medium but between sizes. How does the Harbor Rain Shell run? I want room for a base layer.,59,true,4
+T-10076,2026-10-10T04:45,chat,plus,product_defect,urgent,Safety issue with Summit 45L Pack,The Summit 45L Pack has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,3,true,3
+T-10077,2026-10-10T04:49,email,standard,sizing,low,Sizing advice for Cascade Water Filter,I'm usually a medium but between sizes. How does the Cascade Water Filter run? I want room for a base layer.,632,true,
+T-10078,2026-10-10T07:04,web_form,standard,returns,low,How do I exchange for a different size,I need to exchange the Ember Camp Stove for one size up. Order HP-462101. Do I need a return label?,467,true,4
+T-10079,2026-10-10T08:51,chat,plus,shipping,urgent,Need it before my trip,My Drift 20F Sleeping Bag (order HP-469242) is still in transit and I leave for a backpacking trip in 2 days. Can you expedite or send a replacement?,2,true,
+T-10080,2026-10-10T14:27,chat,standard,returns,medium,Return window question,I bought the Alpine Trekking Poles 17 days ago. Is it still within the return window?,24,true,
+T-10081,2026-10-10T15:19,chat,standard,shipping,medium,Where is my order HP-824111?,I ordered the Alpine Trekking Poles 20 days ago and tracking still says label created. Can you tell me when it will ship?,79,true,
+T-10082,2026-10-10T21:16,chat,standard,shipping,high,Where is my order HP-710318?,I ordered the Harbor Rain Shell 20 days ago and tracking still says label created. Can you tell me when it will ship?,33,true,5
+T-10083,2026-10-10T21:31,web_form,standard,billing,low,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $185.00, for the Pine Merino Base Layer.",872,true,3
+T-10084,2026-10-11T04:18,email,standard,account,low,Rewards points missing,My rewards points from order HP-340241 never showed up. I should have about 150 points.,1713,true,4
+T-10085,2026-10-11T08:53,web_form,standard,product_defect,high,Seam leaking,My Ember Camp Stove leaked through the seams in light rain on day 2 of my trip. Is this covered by warranty?,20,false,
+T-10086,2026-10-11T09:10,email,standard,product_defect,high,TrailRunner GTX Shoes broke on first use,The zipper on my TrailRunner GTX Shoes split the first time I used it. Order HP-706337. This is really disappointing.,79,true,
+T-10087,2026-10-11T15:43,chat,plus,billing,medium,Price dropped after I bought,The Drift 20F Sleeping Bag went on sale 8 days after I bought it. Do you offer price adjustments?,98,false,
+T-10088,2026-10-11T16:05,web_form,plus,returns,low,Return request for Summit 45L Pack,The Summit 45L Pack from order HP-355446 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,405,true,3
+T-10089,2026-10-11T16:05,web_form,standard,sizing,low,Torso length for Alpine Trekking Poles,My torso is 19 inches. Which size of the Alpine Trekking Poles should I get?,614,true,4
+T-10090,2026-10-11T21:51,phone,standard,account,low,Can't log in,I keep getting 'invalid password' even after resetting it twice. I need to see my order history.,49,false,
+T-10091,2026-10-11T22:21,email,plus,billing,high,Charged twice for order HP-246989,My card statement shows two charges of $162.95 for order HP-246989. Please refund the duplicate.,19,true,
+T-10092,2026-10-12T05:00,web_form,standard,shipping,medium,Where is my order HP-825490?,I ordered the Pine Merino Base Layer 6 days ago and tracking still says label created. Can you tell me when it will ship?,375,true,5
+T-10093,2026-10-12T06:47,email,standard,product_defect,urgent,Safety issue with TrailRunner GTX Shoes,The TrailRunner GTX Shoes has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,21,true,
+T-10094,2026-10-12T12:54,chat,standard,shipping,medium,Package marked delivered but not here,USPS says order HP-269633 was delivered yesterday in Duluth but there is nothing at my door. I checked with neighbors.,54,true,4
+T-10095,2026-10-12T22:18,chat,standard,sizing,low,Will the Alpine Trekking Poles fit wide feet?,I have wide feet and most shoes are tight. Does the Alpine Trekking Poles come in wide?,143,true,
+T-10096,2026-10-13T00:22,email,standard,product_defect,urgent,Safety issue with Ember Camp Stove,The Ember Camp Stove has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,46,true,2
+T-10097,2026-10-13T03:57,phone,standard,billing,medium,Price dropped after I bought,The Cascade Water Filter went on sale 2 days after I bought it. Do you offer price adjustments?,60,true,5
+T-10098,2026-10-13T04:59,email,plus,returns,low,How do I exchange for a different size,I need to exchange the Ridgeline 2P Tent for one size up. Order HP-622700. Do I need a return label?,590,true,
+T-10099,2026-10-13T05:29,web_form,standard,sizing,low,Will the Ridgeline 2P Tent fit wide feet?,I have wide feet and most shoes are tight. Does the Ridgeline 2P Tent come in wide?,501,false,
+T-10100,2026-10-13T06:55,email,plus,billing,low,Invoice needed for my company,Can you send an invoice with our company name for order HP-433739? Our finance team needs it for reimbursement.,1041,true,
+T-10101,2026-10-13T08:05,email,standard,product_defect,high,Warranty claim,One of my Alpine Trekking Poles snapped at the lower section after 11 months. I'd like to file a warranty claim.,233,true,
+T-10102,2026-10-13T08:44,chat,standard,product_defect,urgent,Safety issue with Summit 45L Pack,The Summit 45L Pack has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,4,true,
+T-10103,2026-10-13T10:30,email,pro,shipping,high,Wrong address on order,I just noticed order HP-160489 is going to my old address in Reno. Can you change it before it ships?,101,true,
+T-10104,2026-10-13T11:34,email,standard,returns,low,Refund not received,"I returned order HP-361644 17 days ago and UPS shows it was delivered to you, but I haven't seen the refund yet.",160,false,
+T-10105,2026-10-13T13:10,email,standard,billing,medium,Price dropped after I bought,The Summit 45L Pack went on sale 6 days after I bought it. Do you offer price adjustments?,200,true,
+T-10106,2026-10-13T14:23,web_form,standard,product_defect,urgent,Safety issue with Ember Camp Stove,The Ember Camp Stove has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,16,true,5
+T-10107,2026-10-13T16:09,chat,standard,returns,low,Return request for TrailRunner GTX Shoes,The TrailRunner GTX Shoes from order HP-844022 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,350,false,
+T-10108,2026-10-13T17:46,web_form,standard,returns,low,How do I exchange for a different size,I need to exchange the Pine Merino Base Layer for one size up. Order HP-785723. Do I need a return label?,809,true,2
+T-10109,2026-10-14T02:38,email,standard,product_defect,high,Summit 45L Pack broke on first use,The zipper on my Summit 45L Pack split the first time I used it. Order HP-503113. This is really disappointing.,233,true,4
+T-10110,2026-10-14T07:57,web_form,standard,shipping,high,Need it before my trip,My TrailRunner GTX Shoes (order HP-644988) is still in transit and I leave for a backpacking trip in 14 days. Can you expedite or send a replacement?,39,true,
+T-10111,2026-10-14T10:59,email,standard,returns,low,Return window question,I bought the Ember Camp Stove 11 days ago. Is it still within the return window?,160,true,
+T-10112,2026-10-14T11:53,email,pro,shipping,high,Wrong address on order,I just noticed order HP-168938 is going to my old address in Portland. Can you change it before it ships?,173,true,
+T-10113,2026-10-14T18:27,email,standard,returns,low,Refund not received,"I returned order HP-854126 19 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",147,true,4
+T-10114,2026-10-15T01:40,email,plus,returns,low,Refund not received,"I returned order HP-704513 7 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",497,true,
+T-10115,2026-10-15T01:41,chat,standard,returns,low,Return request for Ember Camp Stove,The Ember Camp Stove from order HP-836055 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,318,true,3
+T-10116,2026-10-15T02:30,email,standard,product_defect,urgent,Safety issue with Summit 45L Pack,The Summit 45L Pack has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,76,true,3
+T-10117,2026-10-15T05:07,web_form,plus,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,76,true,3
+T-10118,2026-10-15T06:17,chat,pro,product_defect,urgent,Cascade Water Filter broke on first use,The zipper on my Cascade Water Filter split the first time I used it. Order HP-351796. This is really disappointing.,13,true,3
+T-10119,2026-10-15T08:26,email,standard,product_defect,urgent,Safety issue with Pine Merino Base Layer,The Pine Merino Base Layer has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,17,true,3
+T-10120,2026-10-15T11:34,email,standard,billing,high,Charged twice for order HP-759438,My card statement shows two charges of $277.95 for order HP-759438. Please refund the duplicate.,55,true,4
+T-10121,2026-10-15T15:53,web_form,standard,returns,low,Refund not received,"I returned order HP-383008 5 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",301,true,
+T-10122,2026-10-15T17:17,web_form,standard,billing,medium,Price dropped after I bought,The Harbor Rain Shell went on sale 18 days after I bought it. Do you offer price adjustments?,250,true,4
+T-10123,2026-10-15T21:07,email,plus,shipping,medium,Package marked delivered but not here,FedEx says order HP-799177 was delivered yesterday in Burlington but there is nothing at my door. I checked with neighbors.,129,true,4
+T-10124,2026-10-15T22:51,web_form,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-749795 has not moved in 19 days. It is stuck at the USPS facility.,532,true,4
+T-10125,2026-10-16T01:53,email,plus,shipping,medium,Tracking hasn't updated,Tracking for HP-460948 has not moved in 18 days. It is stuck at the USPS facility.,159,true,4
+T-10126,2026-10-16T02:23,email,plus,sizing,low,Sizing advice for Pine Merino Base Layer,I'm usually a medium but between sizes. How does the Pine Merino Base Layer run? I want room for a base layer.,1142,true,
+T-10127,2026-10-16T03:15,chat,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,171,true,4
+T-10128,2026-10-16T05:02,chat,pro,returns,low,How do I exchange for a different size,I need to exchange the Summit 45L Pack for one size up. Order HP-311781. Do I need a return label?,30,false,
+T-10129,2026-10-16T10:00,email,standard,shipping,medium,Wrong address on order,I just noticed order HP-317407 is going to my old address in Duluth. Can you change it before it ships?,676,true,4
+T-10130,2026-10-16T11:23,chat,plus,shipping,low,Wrong address on order,I just noticed order HP-434519 is going to my old address in Burlington. Can you change it before it ships?,273,true,
+T-10131,2026-10-16T11:31,web_form,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-578818 has not moved in 8 days. It is stuck at the FedEx facility.,216,true,
+T-10132,2026-10-16T11:57,email,standard,product_defect,high,Seam leaking,My Cascade Water Filter leaked through the seams in light rain on day 16 of my trip. Is this covered by warranty?,51,true,
+T-10133,2026-10-16T18:17,email,standard,account,low,Can't log in,I keep getting 'invalid password' even after resetting it twice. I need to see my order history.,417,true,4
+T-10134,2026-10-17T03:12,web_form,standard,returns,low,Refund not received,"I returned order HP-202754 12 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",433,true,
+T-10135,2026-10-17T03:27,email,standard,shipping,high,Need it before my trip,My Alpine Trekking Poles (order HP-529208) is still in transit and I leave for a backpacking trip in 5 days. Can you expedite or send a replacement?,56,true,
+T-10136,2026-10-17T03:34,chat,standard,returns,low,Refund not received,"I returned order HP-971074 21 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",232,true,4
+T-10137,2026-10-17T05:46,web_form,plus,returns,low,Refund not received,"I returned order HP-880099 18 days ago and UPS shows it was delivered to you, but I haven't seen the refund yet.",470,false,
+T-10138,2026-10-17T08:18,chat,standard,shipping,high,Need it before my trip,My Alpine Trekking Poles (order HP-762426) is still in transit and I leave for a backpacking trip in 17 days. Can you expedite or send a replacement?,16,true,
+T-10139,2026-10-17T17:12,chat,standard,product_defect,urgent,Safety issue with Ember Camp Stove,The Ember Camp Stove has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,4,true,5
+T-10140,2026-10-17T21:04,email,standard,shipping,medium,Where is my order HP-356341?,I ordered the Harbor Rain Shell 6 days ago and tracking still says label created. Can you tell me when it will ship?,89,true,
+T-10141,2026-10-17T23:19,email,standard,returns,low,Return window question,I bought the Drift 20F Sleeping Bag 4 days ago. Is it still within the return window?,292,true,4
+T-10142,2026-10-18T08:56,email,standard,returns,low,Return request for Ember Camp Stove,The Ember Camp Stove from order HP-527720 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,426,true,
+T-10143,2026-10-18T12:20,chat,plus,returns,low,How do I exchange for a different size,I need to exchange the Pine Merino Base Layer for one size up. Order HP-249543. Do I need a return label?,86,false,
+T-10144,2026-10-18T13:08,email,plus,shipping,medium,Where is my order HP-288001?,I ordered the Drift 20F Sleeping Bag 3 days ago and tracking still says label created. Can you tell me when it will ship?,2140,true,4
+T-10145,2026-10-18T13:22,web_form,standard,shipping,medium,Where is my order HP-801473?,I ordered the Basecamp Down Jacket 20 days ago and tracking still says label created. Can you tell me when it will ship?,174,true,4
+T-10146,2026-10-18T14:18,email,standard,shipping,medium,Where is my order HP-281180?,I ordered the Cascade Water Filter 12 days ago and tracking still says label created. Can you tell me when it will ship?,59,true,4
+T-10147,2026-10-18T14:28,phone,standard,shipping,medium,Wrong address on order,I just noticed order HP-429733 is going to my old address in Austin. Can you change it before it ships?,29,true,3
+T-10148,2026-10-18T16:27,email,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,245,true,
+T-10149,2026-10-18T21:10,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-323989 has not moved in 17 days. It is stuck at the USPS facility.,212,true,
+T-10150,2026-10-18T22:14,chat,standard,sizing,low,Will the Alpine Trekking Poles fit wide feet?,I have wide feet and most shoes are tight. Does the Alpine Trekking Poles come in wide?,108,true,
+T-10151,2026-10-18T22:17,email,plus,shipping,high,Need it before my trip,My Alpine Trekking Poles (order HP-879512) is still in transit and I leave for a backpacking trip in 2 days. Can you expedite or send a replacement?,52,true,
+T-10152,2026-10-19T02:56,email,standard,returns,low,Return window question,I bought the TrailRunner GTX Shoes 10 days ago. Is it still within the return window?,569,true,3
+T-10153,2026-10-19T05:31,phone,standard,sizing,low,Will the Ridgeline 2P Tent fit wide feet?,I have wide feet and most shoes are tight. Does the Ridgeline 2P Tent come in wide?,63,false,
+T-10154,2026-10-19T07:46,chat,standard,shipping,medium,Package marked delivered but not here,UPS says order HP-834729 was delivered yesterday in Burlington but there is nothing at my door. I checked with neighbors.,84,true,3
+T-10155,2026-10-19T08:56,chat,plus,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $337.95, for the Basecamp Down Jacket.",57,true,
+T-10156,2026-10-19T13:28,email,standard,product_defect,urgent,Safety issue with Alpine Trekking Poles,The Alpine Trekking Poles has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,24,true,
+T-10157,2026-10-19T15:00,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-362732 has not moved in 10 days. It is stuck at the USPS facility.,522,true,5
+T-10158,2026-10-19T15:28,email,standard,product_defect,medium,Seam leaking,My Summit 45L Pack leaked through the seams in light rain on day 11 of my trip. Is this covered by warranty?,455,true,3
+T-10159,2026-10-19T18:52,chat,standard,shipping,medium,Wrong address on order,I just noticed order HP-529934 is going to my old address in Duluth. Can you change it before it ships?,94,true,
+T-10160,2026-10-19T19:37,email,standard,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $99.99, for the Ember Camp Stove.",249,true,3
+T-10161,2026-10-19T21:39,email,standard,product_defect,urgent,Safety issue with Pine Merino Base Layer,The Pine Merino Base Layer has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,22,true,3
+T-10162,2026-10-19T23:06,web_form,standard,shipping,high,Need it before my trip,My Harbor Rain Shell (order HP-439145) is still in transit and I leave for a backpacking trip in 6 days. Can you expedite or send a replacement?,146,true,3
+T-10163,2026-10-19T23:15,chat,plus,sizing,low,Torso length for Cascade Water Filter,My torso is 19 inches. Which size of the Cascade Water Filter should I get?,42,true,4
+T-10164,2026-10-20T00:50,email,standard,sizing,low,Sizing advice for Summit 45L Pack,I'm usually a medium but between sizes. How does the Summit 45L Pack run? I want room for a base layer.,409,true,
+T-10165,2026-10-20T09:34,chat,standard,sizing,low,Will the Summit 45L Pack fit wide feet?,I have wide feet and most shoes are tight. Does the Summit 45L Pack come in wide?,36,true,3
+T-10166,2026-10-20T11:13,chat,standard,shipping,medium,Package marked delivered but not here,FedEx says order HP-389887 was delivered yesterday in Reno but there is nothing at my door. I checked with neighbors.,138,true,4
+T-10167,2026-10-20T18:42,email,pro,returns,medium,Return request for Pine Merino Base Layer,The Pine Merino Base Layer from order HP-429237 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,471,false,
+T-10168,2026-10-20T19:40,chat,plus,product_defect,high,TrailRunner GTX Shoes broke on first use,The zipper on my TrailRunner GTX Shoes split the first time I used it. Order HP-813909. This is really disappointing.,8,true,
+T-10169,2026-10-20T20:12,web_form,plus,returns,low,Return window question,I bought the Pine Merino Base Layer 11 days ago. Is it still within the return window?,412,true,3
+T-10170,2026-10-20T20:36,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-326168 has not moved in 17 days. It is stuck at the FedEx facility.,689,true,4
+T-10171,2026-10-20T21:18,email,plus,returns,low,How do I exchange for a different size,I need to exchange the Ember Camp Stove for one size up. Order HP-251108. Do I need a return label?,681,true,2
+T-10172,2026-10-21T08:58,chat,standard,returns,low,Refund not received,"I returned order HP-409958 13 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",119,true,3
+T-10173,2026-10-21T14:11,phone,plus,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,69,false,
+T-10174,2026-10-21T14:43,chat,standard,product_defect,urgent,Warranty claim,One of my Pine Merino Base Layer snapped at the lower section after 12 months. I'd like to file a warranty claim.,2,true,
+T-10175,2026-10-21T18:01,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-472227 has not moved in 14 days. It is stuck at the USPS facility.,192,true,
+T-10176,2026-10-21T18:19,web_form,standard,returns,low,Return window question,I bought the Ridgeline 2P Tent 14 days ago. Is it still within the return window?,764,true,4
+T-10177,2026-10-21T19:52,email,standard,product_defect,medium,Warranty claim,One of my Drift 20F Sleeping Bag snapped at the lower section after 20 months. I'd like to file a warranty claim.,1486,true,2
+T-10178,2026-10-21T23:09,web_form,pro,returns,high,Return window question,I bought the Alpine Trekking Poles 12 days ago. Is it still within the return window?,451,true,4
+T-10179,2026-10-22T00:36,email,plus,billing,medium,Invoice needed for my company,Can you send an invoice with our company name for order HP-719860? Our finance team needs it for reimbursement.,359,true,4
+T-10180,2026-10-22T08:58,chat,standard,shipping,medium,Package marked delivered but not here,USPS says order HP-604167 was delivered yesterday in Duluth but there is nothing at my door. I checked with neighbors.,89,true,4
+T-10181,2026-10-22T09:26,chat,plus,sizing,low,Sizing advice for TrailRunner GTX Shoes,I'm usually a medium but between sizes. How does the TrailRunner GTX Shoes run? I want room for a base layer.,277,true,3
+T-10182,2026-10-22T12:47,chat,standard,product_defect,urgent,Safety issue with Alpine Trekking Poles,The Alpine Trekking Poles has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,44,true,3
+T-10183,2026-10-23T00:37,email,plus,sizing,low,Will the Basecamp Down Jacket fit wide feet?,I have wide feet and most shoes are tight. Does the Basecamp Down Jacket come in wide?,1169,true,
+T-10184,2026-10-23T03:33,email,plus,returns,low,How do I exchange for a different size,I need to exchange the Harbor Rain Shell for one size up. Order HP-571285. Do I need a return label?,1772,true,3
+T-10185,2026-10-23T07:08,email,standard,sizing,low,Torso length for Ember Camp Stove,My torso is 19 inches. Which size of the Ember Camp Stove should I get?,584,true,4
+T-10186,2026-10-23T08:18,chat,plus,returns,low,Refund not received,"I returned order HP-959297 17 days ago and UPS shows it was delivered to you, but I haven't seen the refund yet.",37,false,
+T-10187,2026-10-23T15:44,chat,standard,returns,low,How do I exchange for a different size,I need to exchange the Pine Merino Base Layer for one size up. Order HP-782872. Do I need a return label?,127,true,4
+T-10188,2026-10-23T15:53,email,plus,shipping,medium,Where is my order HP-306311?,I ordered the Harbor Rain Shell 6 days ago and tracking still says label created. Can you tell me when it will ship?,717,true,5
+T-10189,2026-10-23T16:32,phone,standard,product_defect,high,Warranty claim,One of my Alpine Trekking Poles snapped at the lower section after 19 months. I'd like to file a warranty claim.,28,false,
+T-10190,2026-10-23T22:51,phone,standard,product_defect,high,Arrived damaged,The Drift 20F Sleeping Bag from order HP-479544 arrived with a torn panel. The box was crushed too.,53,true,
+T-10191,2026-10-23T23:29,email,plus,product_defect,urgent,Summit 45L Pack broke on first use,The zipper on my Summit 45L Pack split the first time I used it. Order HP-929276. This is really disappointing.,41,true,
+T-10192,2026-10-24T03:14,email,standard,shipping,high,Need it before my trip,My Pine Merino Base Layer (order HP-893924) is still in transit and I leave for a backpacking trip in 21 days. Can you expedite or send a replacement?,286,true,3
+T-10193,2026-10-24T07:03,email,plus,shipping,medium,Package marked delivered but not here,UPS says order HP-711617 was delivered yesterday in Burlington but there is nothing at my door. I checked with neighbors.,224,true,4
+T-10194,2026-10-24T12:22,email,standard,product_defect,urgent,Safety issue with Pine Merino Base Layer,The Pine Merino Base Layer has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,20,true,
+T-10195,2026-10-24T17:12,email,standard,shipping,medium,Need it before my trip,My Harbor Rain Shell (order HP-265899) is still in transit and I leave for a backpacking trip in 6 days. Can you expedite or send a replacement?,195,true,3
+T-10196,2026-10-24T23:19,chat,standard,product_defect,high,Warranty claim,One of my Pine Merino Base Layer snapped at the lower section after 15 months. I'd like to file a warranty claim.,28,true,4
+T-10197,2026-10-25T02:35,chat,plus,product_defect,urgent,Seam leaking,My Pine Merino Base Layer leaked through the seams in light rain on day 11 of my trip. Is this covered by warranty?,5,true,4
+T-10198,2026-10-25T10:20,chat,standard,shipping,medium,Where is my order HP-978361?,I ordered the Ridgeline 2P Tent 20 days ago and tracking still says label created. Can you tell me when it will ship?,124,false,
+T-10199,2026-10-25T11:52,email,plus,shipping,medium,Package marked delivered but not here,UPS says order HP-404103 was delivered yesterday in Denver but there is nothing at my door. I checked with neighbors.,208,true,4
+T-10200,2026-10-25T16:06,chat,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,60,false,
+T-10201,2026-10-25T19:37,web_form,plus,shipping,medium,Tracking hasn't updated,Tracking for HP-345001 has not moved in 19 days. It is stuck at the UPS facility.,28,true,5
+T-10202,2026-10-25T22:39,email,standard,product_defect,high,Warranty claim,One of my TrailRunner GTX Shoes snapped at the lower section after 7 months. I'd like to file a warranty claim.,122,true,2
+T-10203,2026-10-25T23:57,email,standard,account,high,Delete my account and data,Please delete my account and all personal data you hold about me.,99,true,
+T-10204,2026-10-26T04:27,chat,standard,shipping,medium,Where is my order HP-639994?,I ordered the Alpine Trekking Poles 18 days ago and tracking still says label created. Can you tell me when it will ship?,59,true,5
+T-10205,2026-10-26T04:43,web_form,plus,product_defect,high,Seam leaking,My Summit 45L Pack leaked through the seams in light rain on day 4 of my trip. Is this covered by warranty?,94,true,3
+T-10206,2026-10-26T06:16,email,pro,sizing,medium,Torso length for TrailRunner GTX Shoes,My torso is 19 inches. Which size of the TrailRunner GTX Shoes should I get?,291,true,
+T-10207,2026-10-26T10:24,chat,plus,shipping,medium,Where is my order HP-464377?,I ordered the Basecamp Down Jacket 3 days ago and tracking still says label created. Can you tell me when it will ship?,115,true,
+T-10208,2026-10-26T10:28,web_form,pro,shipping,urgent,Package marked delivered but not here,UPS says order HP-248493 was delivered yesterday in Asheville but there is nothing at my door. I checked with neighbors.,44,false,
+T-10209,2026-10-26T18:49,email,standard,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $184.00, for the Basecamp Down Jacket.",78,true,
+T-10210,2026-10-27T01:59,email,plus,returns,medium,How do I exchange for a different size,I need to exchange the Harbor Rain Shell for one size up. Order HP-925445. Do I need a return label?,288,true,3
+T-10211,2026-10-27T06:47,email,standard,returns,low,Refund not received,"I returned order HP-393084 18 days ago and UPS shows it was delivered to you, but I haven't seen the refund yet.",868,true,
+T-10212,2026-10-27T08:04,web_form,standard,product_defect,high,Seam leaking,My Cascade Water Filter leaked through the seams in light rain on day 9 of my trip. Is this covered by warranty?,170,true,3
+T-10213,2026-10-27T10:29,chat,plus,returns,low,Refund not received,"I returned order HP-374014 6 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",136,true,4
+T-10214,2026-10-27T12:37,phone,plus,shipping,high,Need it before my trip,My Ridgeline 2P Tent (order HP-658831) is still in transit and I leave for a backpacking trip in 13 days. Can you expedite or send a replacement?,18,true,4
+T-10215,2026-10-27T15:27,chat,standard,returns,low,Return request for Alpine Trekking Poles,The Alpine Trekking Poles from order HP-132725 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,433,true,
+T-10216,2026-10-27T16:15,chat,plus,returns,low,Return window question,I bought the Ember Camp Stove 6 days ago. Is it still within the return window?,164,true,4
+T-10217,2026-10-28T00:13,email,standard,billing,medium,Invoice needed for my company,Can you send an invoice with our company name for order HP-523795? Our finance team needs it for reimbursement.,328,true,
+T-10218,2026-10-28T03:56,chat,standard,sizing,low,Will the TrailRunner GTX Shoes fit wide feet?,I have wide feet and most shoes are tight. Does the TrailRunner GTX Shoes come in wide?,139,true,5
+T-10219,2026-10-28T04:19,web_form,standard,returns,low,Return window question,I bought the Ember Camp Stove 12 days ago. Is it still within the return window?,750,true,
+T-10220,2026-10-28T06:24,chat,standard,returns,low,Refund not received,"I returned order HP-703216 15 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",141,true,
+T-10221,2026-10-28T13:42,chat,plus,returns,low,How do I exchange for a different size,I need to exchange the Drift 20F Sleeping Bag for one size up. Order HP-695111. Do I need a return label?,102,true,
+T-10222,2026-10-29T02:51,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-720286 has not moved in 20 days. It is stuck at the USPS facility.,252,false,
+T-10223,2026-10-29T08:29,email,plus,returns,low,Refund not received,"I returned order HP-317986 13 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",370,true,
+T-10224,2026-10-29T11:08,email,plus,product_defect,high,Warranty claim,One of my TrailRunner GTX Shoes snapped at the lower section after 19 months. I'd like to file a warranty claim.,95,true,
+T-10225,2026-10-29T11:36,phone,plus,returns,low,Return window question,I bought the Harbor Rain Shell 12 days ago. Is it still within the return window?,76,true,4
+T-10226,2026-10-29T11:55,email,standard,billing,medium,Invoice needed for my company,Can you send an invoice with our company name for order HP-190904? Our finance team needs it for reimbursement.,1001,true,
+T-10227,2026-10-29T15:02,phone,standard,returns,low,Return request for TrailRunner GTX Shoes,The TrailRunner GTX Shoes from order HP-528042 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,41,true,
+T-10228,2026-10-29T15:41,chat,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-238968 has not moved in 10 days. It is stuck at the UPS facility.,42,true,
+T-10229,2026-10-29T20:15,phone,standard,shipping,high,Need it before my trip,My Alpine Trekking Poles (order HP-851975) is still in transit and I leave for a backpacking trip in 12 days. Can you expedite or send a replacement?,4,true,4
+T-10230,2026-10-29T23:32,phone,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,176,true,4
+T-10231,2026-10-30T07:36,web_form,standard,returns,low,How do I exchange for a different size,I need to exchange the Summit 45L Pack for one size up. Order HP-943029. Do I need a return label?,308,true,3
+T-10232,2026-10-30T16:56,email,plus,shipping,high,Need it before my trip,My Pine Merino Base Layer (order HP-770386) is still in transit and I leave for a backpacking trip in 17 days. Can you expedite or send a replacement?,33,true,
+T-10233,2026-10-30T19:00,email,standard,sizing,low,Torso length for Ember Camp Stove,My torso is 19 inches. Which size of the Ember Camp Stove should I get?,317,true,3
+T-10234,2026-10-30T22:50,chat,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,302,true,2
+T-10235,2026-10-31T00:14,web_form,standard,shipping,medium,Wrong address on order,I just noticed order HP-654610 is going to my old address in Burlington. Can you change it before it ships?,119,true,3
+T-10236,2026-10-31T03:06,web_form,standard,billing,high,Charged twice for order HP-436126,My card statement shows two charges of $332.95 for order HP-436126. Please refund the duplicate.,52,true,2
+T-10237,2026-10-31T04:26,chat,standard,returns,low,Return request for Ridgeline 2P Tent,The Ridgeline 2P Tent from order HP-286851 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,86,true,3
+T-10238,2026-10-31T04:40,chat,plus,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $25.00, for the Harbor Rain Shell.",130,true,
+T-10239,2026-10-31T05:54,email,standard,returns,low,Return request for Harbor Rain Shell,The Harbor Rain Shell from order HP-492614 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,262,true,
+T-10240,2026-10-31T08:26,email,standard,sizing,low,Sizing advice for Alpine Trekking Poles,I'm usually a medium but between sizes. How does the Alpine Trekking Poles run? I want room for a base layer.,1687,true,
+T-10241,2026-10-31T12:54,email,standard,billing,medium,Price dropped after I bought,The Alpine Trekking Poles went on sale 16 days after I bought it. Do you offer price adjustments?,259,true,4
+T-10242,2026-10-31T13:00,web_form,plus,shipping,medium,Wrong address on order,I just noticed order HP-750305 is going to my old address in Austin. Can you change it before it ships?,772,true,3
+T-10243,2026-10-31T13:15,email,plus,product_defect,high,Warranty claim,One of my Ember Camp Stove snapped at the lower section after 15 months. I'd like to file a warranty claim.,52,true,
+T-10244,2026-10-31T13:21,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-546543 has not moved in 5 days. It is stuck at the FedEx facility.,297,true,3
+T-10245,2026-10-31T14:01,chat,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-398335 has not moved in 6 days. It is stuck at the USPS facility.,71,true,
+T-10246,2026-10-31T14:12,chat,standard,sizing,medium,Torso length for Pine Merino Base Layer,My torso is 19 inches. Which size of the Pine Merino Base Layer should I get?,60,true,4
+T-10247,2026-10-31T16:50,email,plus,returns,low,Return window question,I bought the Pine Merino Base Layer 5 days ago. Is it still within the return window?,570,true,3
+T-10248,2026-10-31T17:55,web_form,standard,product_defect,high,Arrived damaged,The Drift 20F Sleeping Bag from order HP-988473 arrived with a torn panel. The box was crushed too.,42,true,4
+T-10249,2026-10-31T18:10,chat,standard,product_defect,high,Arrived damaged,The Basecamp Down Jacket from order HP-584755 arrived with a torn panel. The box was crushed too.,30,true,
+T-10250,2026-10-31T22:25,email,standard,billing,medium,Price dropped after I bought,The Basecamp Down Jacket went on sale 21 days after I bought it. Do you offer price adjustments?,611,false,
+T-10251,2026-10-31T23:11,email,standard,sizing,medium,Torso length for Pine Merino Base Layer,My torso is 19 inches. Which size of the Pine Merino Base Layer should I get?,239,true,4
+T-10252,2026-11-01T04:49,chat,standard,billing,medium,Price dropped after I bought,The Basecamp Down Jacket went on sale 20 days after I bought it. Do you offer price adjustments?,22,true,3
+T-10253,2026-11-01T05:57,email,standard,returns,low,How do I exchange for a different size,I need to exchange the Alpine Trekking Poles for one size up. Order HP-135990. Do I need a return label?,242,true,
+T-10254,2026-11-01T07:41,chat,standard,product_defect,urgent,Safety issue with Drift 20F Sleeping Bag,The Drift 20F Sleeping Bag has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,10,true,
+T-10255,2026-11-01T08:07,chat,standard,product_defect,high,Arrived damaged,The Cascade Water Filter from order HP-490842 arrived with a torn panel. The box was crushed too.,8,true,2
+T-10256,2026-11-01T08:21,email,standard,sizing,low,Will the Ridgeline 2P Tent fit wide feet?,I have wide feet and most shoes are tight. Does the Ridgeline 2P Tent come in wide?,378,true,
+T-10257,2026-11-01T09:34,phone,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,27,true,
+T-10258,2026-11-01T11:51,web_form,plus,returns,low,Refund not received,"I returned order HP-530898 12 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",530,true,4
+T-10259,2026-11-01T14:53,email,standard,returns,low,Return request for TrailRunner GTX Shoes,The TrailRunner GTX Shoes from order HP-370977 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,176,true,4
+T-10260,2026-11-01T18:23,phone,standard,shipping,medium,Package marked delivered but not here,USPS says order HP-762564 was delivered yesterday in Asheville but there is nothing at my door. I checked with neighbors.,25,true,3
+T-10261,2026-11-01T19:31,email,standard,shipping,medium,Package marked delivered but not here,FedEx says order HP-475595 was delivered yesterday in Asheville but there is nothing at my door. I checked with neighbors.,522,true,
+T-10262,2026-11-01T19:56,chat,standard,account,low,Rewards points missing,My rewards points from order HP-388347 never showed up. I should have about 480 points.,70,true,
+T-10263,2026-11-01T23:14,email,standard,shipping,medium,Where is my order HP-441029?,I ordered the Cascade Water Filter 9 days ago and tracking still says label created. Can you tell me when it will ship?,238,true,
+T-10264,2026-11-02T01:24,email,standard,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $319.99, for the Alpine Trekking Poles.",442,true,2
+T-10265,2026-11-02T01:35,email,standard,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $195.99, for the TrailRunner GTX Shoes.",215,true,4
+T-10266,2026-11-02T04:33,phone,plus,product_defect,high,Harbor Rain Shell broke on first use,The zipper on my Harbor Rain Shell split the first time I used it. Order HP-228338. This is really disappointing.,19,true,
+T-10267,2026-11-02T06:10,email,standard,account,low,Rewards points missing,My rewards points from order HP-938658 never showed up. I should have about 480 points.,187,true,
+T-10268,2026-11-02T06:22,email,standard,shipping,medium,Where is my order HP-720867?,I ordered the Pine Merino Base Layer 14 days ago and tracking still says label created. Can you tell me when it will ship?,70,true,4
+T-10269,2026-11-02T06:56,chat,standard,billing,high,Charged twice for order HP-672199,My card statement shows two charges of $163.99 for order HP-672199. Please refund the duplicate.,24,true,4
+T-10270,2026-11-02T10:18,chat,standard,shipping,medium,Where is my order HP-213058?,I ordered the Harbor Rain Shell 10 days ago and tracking still says label created. Can you tell me when it will ship?,33,true,2
+T-10271,2026-11-02T10:27,email,standard,shipping,medium,Where is my order HP-662058?,I ordered the Harbor Rain Shell 11 days ago and tracking still says label created. Can you tell me when it will ship?,320,true,2
+T-10272,2026-11-02T10:33,chat,standard,product_defect,urgent,Safety issue with Drift 20F Sleeping Bag,The Drift 20F Sleeping Bag has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,3,true,4
+T-10273,2026-11-02T12:49,phone,plus,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $50.99, for the Alpine Trekking Poles.",16,true,5
+T-10274,2026-11-02T14:53,web_form,standard,shipping,high,Need it before my trip,My Ridgeline 2P Tent (order HP-255169) is still in transit and I leave for a backpacking trip in 5 days. Can you expedite or send a replacement?,143,true,4
+T-10275,2026-11-02T19:42,email,standard,returns,low,How do I exchange for a different size,I need to exchange the Cascade Water Filter for one size up. Order HP-282744. Do I need a return label?,682,true,5
+T-10276,2026-11-03T03:49,email,plus,shipping,high,Where is my order HP-826510?,I ordered the Drift 20F Sleeping Bag 21 days ago and tracking still says label created. Can you tell me when it will ship?,152,false,
+T-10277,2026-11-03T03:51,web_form,standard,billing,medium,Price dropped after I bought,The Harbor Rain Shell went on sale 13 days after I bought it. Do you offer price adjustments?,933,true,
+T-10278,2026-11-03T05:15,email,standard,shipping,medium,Where is my order HP-955355?,I ordered the Alpine Trekking Poles 8 days ago and tracking still says label created. Can you tell me when it will ship?,245,false,
+T-10279,2026-11-03T08:45,email,plus,product_defect,urgent,Safety issue with Summit 45L Pack,The Summit 45L Pack has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,16,false,
+T-10280,2026-11-03T09:38,email,plus,sizing,medium,Sizing advice for Pine Merino Base Layer,I'm usually a medium but between sizes. How does the Pine Merino Base Layer run? I want room for a base layer.,368,true,4
+T-10281,2026-11-03T09:56,web_form,standard,shipping,medium,Package marked delivered but not here,FedEx says order HP-392936 was delivered yesterday in Duluth but there is nothing at my door. I checked with neighbors.,109,true,
+T-10282,2026-11-03T11:05,email,standard,returns,low,Return window question,I bought the Basecamp Down Jacket 7 days ago. Is it still within the return window?,847,true,3
+T-10283,2026-11-03T11:25,chat,pro,shipping,high,Where is my order HP-221123?,I ordered the Pine Merino Base Layer 16 days ago and tracking still says label created. Can you tell me when it will ship?,53,true,4
+T-10284,2026-11-03T11:49,chat,standard,returns,low,Return request for Drift 20F Sleeping Bag,The Drift 20F Sleeping Bag from order HP-110616 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,250,true,
+T-10285,2026-11-03T13:08,email,plus,shipping,medium,Wrong address on order,I just noticed order HP-234642 is going to my old address in Burlington. Can you change it before it ships?,322,true,4
+T-10286,2026-11-03T13:13,email,standard,shipping,medium,Wrong address on order,I just noticed order HP-660109 is going to my old address in Burlington. Can you change it before it ships?,339,true,
+T-10287,2026-11-03T19:24,phone,standard,sizing,low,Sizing advice for Ridgeline 2P Tent,I'm usually a medium but between sizes. How does the Ridgeline 2P Tent run? I want room for a base layer.,100,true,4
+T-10288,2026-11-03T19:29,web_form,standard,sizing,medium,Torso length for Cascade Water Filter,My torso is 19 inches. Which size of the Cascade Water Filter should I get?,98,true,4
+T-10289,2026-11-03T21:48,email,standard,billing,medium,Price dropped after I bought,The Alpine Trekking Poles went on sale 2 days after I bought it. Do you offer price adjustments?,289,true,
+T-10290,2026-11-04T01:14,chat,standard,shipping,medium,Package marked delivered but not here,UPS says order HP-873071 was delivered yesterday in Burlington but there is nothing at my door. I checked with neighbors.,37,true,
+T-10291,2026-11-04T03:30,phone,plus,billing,low,Invoice needed for my company,Can you send an invoice with our company name for order HP-648986? Our finance team needs it for reimbursement.,58,true,
+T-10292,2026-11-04T03:52,email,standard,account,low,Rewards points missing,My rewards points from order HP-738964 never showed up. I should have about 480 points.,781,true,
+T-10293,2026-11-04T07:23,email,standard,account,low,Rewards points missing,My rewards points from order HP-434336 never showed up. I should have about 900 points.,277,true,
+T-10294,2026-11-04T07:24,email,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,1049,false,
+T-10295,2026-11-04T09:25,phone,plus,product_defect,high,Seam leaking,My Summit 45L Pack leaked through the seams in light rain on day 9 of my trip. Is this covered by warranty?,33,true,3
+T-10296,2026-11-04T12:20,chat,standard,product_defect,high,Warranty claim,One of my Basecamp Down Jacket snapped at the lower section after 5 months. I'd like to file a warranty claim.,32,true,3
+T-10297,2026-11-04T15:37,email,plus,shipping,medium,Where is my order HP-249079?,I ordered the Harbor Rain Shell 3 days ago and tracking still says label created. Can you tell me when it will ship?,243,true,4
+T-10298,2026-11-04T15:49,phone,standard,shipping,medium,Package marked delivered but not here,UPS says order HP-380325 was delivered yesterday in Burlington but there is nothing at my door. I checked with neighbors.,14,true,5
+T-10299,2026-11-04T16:38,phone,standard,billing,high,Charged twice for order HP-392701,My card statement shows two charges of $397.99 for order HP-392701. Please refund the duplicate.,7,true,
+T-10300,2026-11-04T18:24,email,standard,product_defect,high,Warranty claim,One of my Ridgeline 2P Tent snapped at the lower section after 5 months. I'd like to file a warranty claim.,104,true,4
+T-10301,2026-11-04T22:15,chat,standard,returns,low,Return window question,I bought the Drift 20F Sleeping Bag 8 days ago. Is it still within the return window?,282,true,4
+T-10302,2026-11-04T23:55,email,standard,returns,low,Return window question,I bought the Basecamp Down Jacket 15 days ago. Is it still within the return window?,427,true,
+T-10303,2026-11-05T00:13,email,standard,billing,medium,Price dropped after I bought,The Harbor Rain Shell went on sale 3 days after I bought it. Do you offer price adjustments?,438,true,
+T-10304,2026-11-05T07:40,chat,standard,shipping,medium,Package marked delivered but not here,USPS says order HP-753068 was delivered yesterday in Boise but there is nothing at my door. I checked with neighbors.,78,false,
+T-10305,2026-11-05T09:49,email,standard,billing,low,Price dropped after I bought,The TrailRunner GTX Shoes went on sale 18 days after I bought it. Do you offer price adjustments?,346,true,3
+T-10306,2026-11-05T15:52,email,plus,shipping,medium,Wrong address on order,I just noticed order HP-365774 is going to my old address in Austin. Can you change it before it ships?,88,true,5
+T-10307,2026-11-05T15:54,email,standard,returns,low,Return request for Alpine Trekking Poles,The Alpine Trekking Poles from order HP-854026 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,274,true,4
+T-10308,2026-11-05T19:42,email,plus,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,217,true,4
+T-10309,2026-11-05T21:45,web_form,standard,account,low,Can't log in,I keep getting 'invalid password' even after resetting it twice. I need to see my order history.,1526,true,4
+T-10310,2026-11-05T23:10,web_form,plus,shipping,medium,Where is my order HP-152339?,I ordered the Cascade Water Filter 19 days ago and tracking still says label created. Can you tell me when it will ship?,367,true,
+T-10311,2026-11-06T02:39,email,standard,sizing,low,Will the Cascade Water Filter fit wide feet?,I have wide feet and most shoes are tight. Does the Cascade Water Filter come in wide?,589,true,
+T-10312,2026-11-06T05:02,phone,plus,shipping,medium,Need it before my trip,My Ridgeline 2P Tent (order HP-933313) is still in transit and I leave for a backpacking trip in 7 days. Can you expedite or send a replacement?,47,true,5
+T-10313,2026-11-06T08:21,email,standard,billing,high,Charged twice for order HP-783968,My card statement shows two charges of $201.99 for order HP-783968. Please refund the duplicate.,71,true,
+T-10314,2026-11-06T11:00,chat,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-898035 has not moved in 14 days. It is stuck at the UPS facility.,104,true,2
+T-10315,2026-11-06T13:59,chat,standard,sizing,low,Will the Alpine Trekking Poles fit wide feet?,I have wide feet and most shoes are tight. Does the Alpine Trekking Poles come in wide?,82,true,
+T-10316,2026-11-06T18:11,phone,standard,sizing,low,Sizing advice for Drift 20F Sleeping Bag,I'm usually a medium but between sizes. How does the Drift 20F Sleeping Bag run? I want room for a base layer.,51,true,4
+T-10317,2026-11-06T19:52,email,plus,product_defect,high,Seam leaking,My TrailRunner GTX Shoes leaked through the seams in light rain on day 5 of my trip. Is this covered by warranty?,21,true,2
+T-10318,2026-11-06T23:40,phone,standard,shipping,medium,Where is my order HP-468221?,I ordered the Basecamp Down Jacket 19 days ago and tracking still says label created. Can you tell me when it will ship?,74,false,
+T-10319,2026-11-07T01:15,email,standard,sizing,low,Torso length for Cascade Water Filter,My torso is 19 inches. Which size of the Cascade Water Filter should I get?,363,true,
+T-10320,2026-11-07T14:10,email,plus,shipping,high,Need it before my trip,My Pine Merino Base Layer (order HP-362866) is still in transit and I leave for a backpacking trip in 21 days. Can you expedite or send a replacement?,168,true,4
+T-10321,2026-11-08T01:26,email,pro,returns,medium,Return window question,I bought the Summit 45L Pack 15 days ago. Is it still within the return window?,154,false,
+T-10322,2026-11-08T02:42,web_form,pro,product_defect,high,Seam leaking,My Drift 20F Sleeping Bag leaked through the seams in light rain on day 8 of my trip. Is this covered by warranty?,321,true,3
+T-10323,2026-11-08T05:28,email,standard,returns,low,Refund not received,"I returned order HP-460625 11 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",650,true,5
+T-10324,2026-11-08T12:05,email,standard,shipping,low,Where is my order HP-438622?,I ordered the Summit 45L Pack 7 days ago and tracking still says label created. Can you tell me when it will ship?,229,true,
+T-10325,2026-11-08T13:20,web_form,plus,shipping,low,Wrong address on order,I just noticed order HP-842389 is going to my old address in Asheville. Can you change it before it ships?,728,true,3
+T-10326,2026-11-08T14:27,email,standard,shipping,medium,Package marked delivered but not here,FedEx says order HP-152103 was delivered yesterday in Burlington but there is nothing at my door. I checked with neighbors.,616,true,4
+T-10327,2026-11-08T15:37,email,standard,account,low,Rewards points missing,My rewards points from order HP-640697 never showed up. I should have about 150 points.,165,false,
+T-10328,2026-11-08T19:44,chat,standard,sizing,low,Torso length for Ridgeline 2P Tent,My torso is 19 inches. Which size of the Ridgeline 2P Tent should I get?,106,true,5
+T-10329,2026-11-08T22:26,email,plus,shipping,medium,Tracking hasn't updated,Tracking for HP-372057 has not moved in 6 days. It is stuck at the UPS facility.,783,true,3
+T-10330,2026-11-09T02:59,email,plus,account,low,Rewards points missing,My rewards points from order HP-400860 never showed up. I should have about 900 points.,463,true,
+T-10331,2026-11-09T10:49,email,plus,shipping,medium,Wrong address on order,I just noticed order HP-490691 is going to my old address in Boise. Can you change it before it ships?,258,true,5
+T-10332,2026-11-09T11:02,email,plus,sizing,low,Sizing advice for Ember Camp Stove,I'm usually a medium but between sizes. How does the Ember Camp Stove run? I want room for a base layer.,1132,true,2
+T-10333,2026-11-09T12:55,chat,plus,shipping,medium,Wrong address on order,I just noticed order HP-251230 is going to my old address in Burlington. Can you change it before it ships?,60,true,
+T-10334,2026-11-09T13:16,web_form,standard,shipping,low,Wrong address on order,I just noticed order HP-987252 is going to my old address in Portland. Can you change it before it ships?,498,true,2
+T-10335,2026-11-09T14:38,web_form,plus,sizing,low,Torso length for Harbor Rain Shell,My torso is 19 inches. Which size of the Harbor Rain Shell should I get?,330,false,
+T-10336,2026-11-09T14:50,chat,pro,sizing,medium,Will the Pine Merino Base Layer fit wide feet?,I have wide feet and most shoes are tight. Does the Pine Merino Base Layer come in wide?,59,true,
+T-10337,2026-11-09T15:24,email,standard,shipping,high,Need it before my trip,My Basecamp Down Jacket (order HP-659088) is still in transit and I leave for a backpacking trip in 18 days. Can you expedite or send a replacement?,37,false,
+T-10338,2026-11-09T16:25,email,pro,shipping,high,Package marked delivered but not here,USPS says order HP-426118 was delivered yesterday in Duluth but there is nothing at my door. I checked with neighbors.,213,true,
+T-10339,2026-11-09T20:25,chat,standard,billing,medium,Price dropped after I bought,The Ridgeline 2P Tent went on sale 10 days after I bought it. Do you offer price adjustments?,17,true,3
+T-10340,2026-11-09T21:05,email,standard,billing,high,Charged twice for order HP-655809,My card statement shows two charges of $299.99 for order HP-655809. Please refund the duplicate.,32,true,4
+T-10341,2026-11-10T03:50,chat,standard,shipping,high,Where is my order HP-545602?,I ordered the Pine Merino Base Layer 15 days ago and tracking still says label created. Can you tell me when it will ship?,8,true,
+T-10342,2026-11-10T06:32,email,standard,shipping,medium,Package marked delivered but not here,USPS says order HP-795368 was delivered yesterday in Denver but there is nothing at my door. I checked with neighbors.,65,true,2
+T-10343,2026-11-10T07:10,email,plus,product_defect,high,Seam leaking,My Pine Merino Base Layer leaked through the seams in light rain on day 20 of my trip. Is this covered by warranty?,41,true,
+T-10344,2026-11-10T14:04,chat,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,17,true,4
+T-10345,2026-11-10T18:57,email,standard,shipping,high,Need it before my trip,My Ridgeline 2P Tent (order HP-521282) is still in transit and I leave for a backpacking trip in 6 days. Can you expedite or send a replacement?,69,true,
+T-10346,2026-11-10T19:30,email,plus,product_defect,urgent,Safety issue with Cascade Water Filter,The Cascade Water Filter has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,60,false,
+T-10347,2026-11-10T19:31,email,standard,product_defect,high,Arrived damaged,The Summit 45L Pack from order HP-651524 arrived with a torn panel. The box was crushed too.,76,true,
+T-10348,2026-11-10T19:47,web_form,plus,shipping,medium,Where is my order HP-547124?,I ordered the Ember Camp Stove 12 days ago and tracking still says label created. Can you tell me when it will ship?,934,true,
+T-10349,2026-11-10T19:48,phone,standard,returns,medium,Refund not received,"I returned order HP-469025 4 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",74,true,4
+T-10350,2026-11-10T20:18,email,standard,returns,low,How do I exchange for a different size,I need to exchange the Pine Merino Base Layer for one size up. Order HP-998877. Do I need a return label?,474,true,3
+T-10351,2026-11-11T06:01,chat,standard,billing,high,Charged twice for order HP-693209,My card statement shows two charges of $232.99 for order HP-693209. Please refund the duplicate.,34,true,
+T-10352,2026-11-11T07:20,chat,standard,shipping,medium,Wrong address on order,I just noticed order HP-207254 is going to my old address in Burlington. Can you change it before it ships?,45,true,5
+T-10353,2026-11-11T07:35,email,plus,returns,low,Return request for Ember Camp Stove,The Ember Camp Stove from order HP-537479 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,791,true,
+T-10354,2026-11-11T08:41,web_form,plus,product_defect,urgent,Safety issue with Pine Merino Base Layer,The Pine Merino Base Layer has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,27,true,3
+T-10355,2026-11-11T17:48,email,standard,sizing,low,Torso length for Alpine Trekking Poles,My torso is 19 inches. Which size of the Alpine Trekking Poles should I get?,263,true,3
+T-10356,2026-11-11T19:31,email,standard,billing,high,Charged twice for order HP-835723,My card statement shows two charges of $89.95 for order HP-835723. Please refund the duplicate.,29,false,
+T-10357,2026-11-11T19:50,email,standard,shipping,high,Need it before my trip,My Cascade Water Filter (order HP-811839) is still in transit and I leave for a backpacking trip in 8 days. Can you expedite or send a replacement?,75,true,
+T-10358,2026-11-11T21:39,phone,standard,product_defect,urgent,Safety issue with Ember Camp Stove,The Ember Camp Stove has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,3,true,
+T-10359,2026-11-11T22:21,chat,standard,returns,low,How do I exchange for a different size,I need to exchange the Harbor Rain Shell for one size up. Order HP-350570. Do I need a return label?,131,true,4
+T-10360,2026-11-11T23:11,email,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,239,true,3
+T-10361,2026-11-12T02:24,email,standard,product_defect,high,Cascade Water Filter broke on first use,The zipper on my Cascade Water Filter split the first time I used it. Order HP-864453. This is really disappointing.,71,true,4
+T-10362,2026-11-12T04:00,email,standard,sizing,low,Will the Alpine Trekking Poles fit wide feet?,I have wide feet and most shoes are tight. Does the Alpine Trekking Poles come in wide?,630,true,3
+T-10363,2026-11-12T04:29,email,standard,product_defect,urgent,Safety issue with Cascade Water Filter,The Cascade Water Filter has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,70,true,4
+T-10364,2026-11-12T07:19,email,standard,returns,medium,How do I exchange for a different size,I need to exchange the Harbor Rain Shell for one size up. Order HP-173535. Do I need a return label?,320,false,
+T-10365,2026-11-12T07:28,email,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,96,true,3
+T-10366,2026-11-12T13:10,web_form,standard,product_defect,high,Seam leaking,My Pine Merino Base Layer leaked through the seams in light rain on day 9 of my trip. Is this covered by warranty?,182,true,4
+T-10367,2026-11-12T15:00,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-125612 has not moved in 3 days. It is stuck at the FedEx facility.,175,true,
+T-10368,2026-11-12T20:54,email,standard,product_defect,high,Ridgeline 2P Tent broke on first use,The zipper on my Ridgeline 2P Tent split the first time I used it. Order HP-648914. This is really disappointing.,150,true,3
+T-10369,2026-11-13T03:09,phone,pro,returns,medium,Refund not received,"I returned order HP-474567 4 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",112,true,
+T-10370,2026-11-13T05:14,email,standard,billing,urgent,Charged twice for order HP-979631,My card statement shows two charges of $427.99 for order HP-979631. Please refund the duplicate.,14,false,
+T-10371,2026-11-13T10:10,chat,plus,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,59,true,4
+T-10372,2026-11-13T16:19,chat,plus,shipping,medium,Wrong address on order,I just noticed order HP-823472 is going to my old address in Reno. Can you change it before it ships?,149,true,4
+T-10373,2026-11-13T18:00,email,standard,returns,low,Refund not received,"I returned order HP-840741 14 days ago and FedEx shows it was delivered to you, but I haven't seen the refund yet.",209,false,
+T-10374,2026-11-13T18:25,email,standard,returns,low,Return window question,I bought the Harbor Rain Shell 13 days ago. Is it still within the return window?,601,true,4
+T-10375,2026-11-13T18:34,chat,standard,shipping,high,Package marked delivered but not here,UPS says order HP-526363 was delivered yesterday in Reno but there is nothing at my door. I checked with neighbors.,27,true,2
+T-10376,2026-11-13T23:26,chat,plus,shipping,medium,Wrong address on order,I just noticed order HP-284682 is going to my old address in Burlington. Can you change it before it ships?,45,true,3
+T-10377,2026-11-14T00:40,email,pro,product_defect,urgent,Ridgeline 2P Tent broke on first use,The zipper on my Ridgeline 2P Tent split the first time I used it. Order HP-763845. This is really disappointing.,47,true,
+T-10378,2026-11-14T00:53,phone,standard,shipping,high,Need it before my trip,My Ridgeline 2P Tent (order HP-134155) is still in transit and I leave for a backpacking trip in 17 days. Can you expedite or send a replacement?,6,true,
+T-10379,2026-11-14T04:51,chat,pro,product_defect,urgent,Safety issue with Pine Merino Base Layer,The Pine Merino Base Layer has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,3,true,
+T-10380,2026-11-14T13:46,web_form,standard,shipping,medium,Where is my order HP-388534?,I ordered the Cascade Water Filter 11 days ago and tracking still says label created. Can you tell me when it will ship?,129,true,3
+T-10381,2026-11-14T16:03,email,standard,billing,medium,Price dropped after I bought,The Summit 45L Pack went on sale 15 days after I bought it. Do you offer price adjustments?,493,true,3
+T-10382,2026-11-14T18:46,email,standard,returns,medium,How do I exchange for a different size,I need to exchange the Pine Merino Base Layer for one size up. Order HP-335323. Do I need a return label?,243,true,
+T-10383,2026-11-14T23:34,phone,standard,billing,high,Charged twice for order HP-969865,My card statement shows two charges of $214.95 for order HP-969865. Please refund the duplicate.,21,true,5
+T-10384,2026-11-15T00:58,email,standard,shipping,medium,Where is my order HP-492153?,I ordered the Cascade Water Filter 11 days ago and tracking still says label created. Can you tell me when it will ship?,193,false,
+T-10385,2026-11-15T02:25,web_form,standard,returns,low,Refund not received,"I returned order HP-607372 5 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",904,true,
+T-10386,2026-11-15T02:37,chat,standard,returns,medium,Return request for Pine Merino Base Layer,The Pine Merino Base Layer from order HP-137624 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,303,false,
+T-10387,2026-11-15T12:15,email,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,559,false,
+T-10388,2026-11-15T14:03,email,standard,product_defect,high,Summit 45L Pack broke on first use,The zipper on my Summit 45L Pack split the first time I used it. Order HP-159699. This is really disappointing.,431,true,3
+T-10389,2026-11-15T15:04,email,standard,returns,low,Refund not received,"I returned order HP-436582 9 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",287,true,4
+T-10390,2026-11-15T20:45,chat,plus,billing,medium,Charged twice for order HP-349491,My card statement shows two charges of $34.95 for order HP-349491. Please refund the duplicate.,98,true,
+T-10391,2026-11-15T22:01,email,plus,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $145.00, for the Ridgeline 2P Tent.",277,true,
+T-10392,2026-11-16T02:24,phone,standard,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $313.99, for the Drift 20F Sleeping Bag.",85,true,3
+T-10393,2026-11-16T02:27,chat,standard,returns,low,Return request for Pine Merino Base Layer,The Pine Merino Base Layer from order HP-774979 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,94,true,
+T-10394,2026-11-16T04:07,email,standard,account,low,Rewards points missing,My rewards points from order HP-213476 never showed up. I should have about 900 points.,1264,true,
+T-10395,2026-11-16T09:02,chat,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-727543 has not moved in 3 days. It is stuck at the FedEx facility.,51,true,4
+T-10396,2026-11-16T09:25,email,standard,shipping,high,Need it before my trip,My Pine Merino Base Layer (order HP-791856) is still in transit and I leave for a backpacking trip in 4 days. Can you expedite or send a replacement?,69,true,
+T-10397,2026-11-16T10:16,email,standard,shipping,medium,Where is my order HP-236841?,I ordered the Basecamp Down Jacket 12 days ago and tracking still says label created. Can you tell me when it will ship?,181,true,3
+T-10398,2026-11-16T10:50,email,standard,sizing,low,Torso length for Ember Camp Stove,My torso is 19 inches. Which size of the Ember Camp Stove should I get?,1279,true,
+T-10399,2026-11-16T21:38,chat,plus,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $154.99, for the Ember Camp Stove.",71,true,
+T-10400,2026-11-16T22:15,web_form,plus,billing,medium,Invoice needed for my company,Can you send an invoice with our company name for order HP-115790? Our finance team needs it for reimbursement.,70,true,
+T-10401,2026-11-17T03:59,chat,standard,returns,low,Return request for Ridgeline 2P Tent,The Ridgeline 2P Tent from order HP-888101 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,165,true,4
+T-10402,2026-11-17T06:32,web_form,plus,shipping,medium,Wrong address on order,I just noticed order HP-355623 is going to my old address in Boise. Can you change it before it ships?,212,true,4
+T-10403,2026-11-17T11:33,email,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,430,false,
+T-10404,2026-11-17T15:50,web_form,plus,billing,low,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $273.95, for the Harbor Rain Shell.",287,false,
+T-10405,2026-11-17T21:47,web_form,standard,shipping,medium,Package marked delivered but not here,UPS says order HP-912944 was delivered yesterday in Asheville but there is nothing at my door. I checked with neighbors.,867,true,
+T-10406,2026-11-17T23:44,chat,standard,returns,low,Return window question,I bought the Harbor Rain Shell 5 days ago. Is it still within the return window?,45,true,2
+T-10407,2026-11-18T07:25,email,standard,shipping,medium,Need it before my trip,My TrailRunner GTX Shoes (order HP-661513) is still in transit and I leave for a backpacking trip in 4 days. Can you expedite or send a replacement?,278,true,
+T-10408,2026-11-18T13:13,chat,plus,shipping,medium,Tracking hasn't updated,Tracking for HP-900183 has not moved in 20 days. It is stuck at the FedEx facility.,100,true,4
+T-10409,2026-11-18T13:57,email,standard,billing,high,Charged twice for order HP-409912,My card statement shows two charges of $60.99 for order HP-409912. Please refund the duplicate.,56,true,
+T-10410,2026-11-19T10:19,chat,standard,product_defect,high,Arrived damaged,The Cascade Water Filter from order HP-669373 arrived with a torn panel. The box was crushed too.,28,true,
+T-10411,2026-11-19T11:29,web_form,standard,sizing,low,Torso length for Summit 45L Pack,My torso is 19 inches. Which size of the Summit 45L Pack should I get?,153,true,3
+T-10412,2026-11-19T15:08,email,standard,shipping,urgent,Need it before my trip,My Ember Camp Stove (order HP-609556) is still in transit and I leave for a backpacking trip in 20 days. Can you expedite or send a replacement?,10,true,
+T-10413,2026-11-20T01:00,chat,pro,shipping,high,Tracking hasn't updated,Tracking for HP-900767 has not moved in 2 days. It is stuck at the UPS facility.,32,true,3
+T-10414,2026-11-20T03:20,email,plus,product_defect,urgent,Seam leaking,My Ridgeline 2P Tent leaked through the seams in light rain on day 14 of my trip. Is this covered by warranty?,19,true,5
+T-10415,2026-11-20T09:07,web_form,standard,returns,low,Return window question,I bought the Drift 20F Sleeping Bag 20 days ago. Is it still within the return window?,123,true,5
+T-10416,2026-11-20T12:18,chat,standard,product_defect,high,Arrived damaged,The Harbor Rain Shell from order HP-322383 arrived with a torn panel. The box was crushed too.,9,false,
+T-10417,2026-11-20T19:46,chat,standard,billing,high,Charged twice for order HP-985098,My card statement shows two charges of $425.95 for order HP-985098. Please refund the duplicate.,19,false,
+T-10418,2026-11-20T20:25,email,plus,shipping,high,Where is my order HP-299798?,I ordered the Basecamp Down Jacket 3 days ago and tracking still says label created. Can you tell me when it will ship?,162,true,3
+T-10419,2026-11-20T21:03,email,standard,sizing,low,Torso length for Summit 45L Pack,My torso is 19 inches. Which size of the Summit 45L Pack should I get?,775,true,
+T-10420,2026-11-20T21:47,phone,plus,returns,medium,How do I exchange for a different size,I need to exchange the Alpine Trekking Poles for one size up. Order HP-120518. Do I need a return label?,34,true,5
+T-10421,2026-11-20T22:31,phone,standard,product_defect,high,Seam leaking,My Ridgeline 2P Tent leaked through the seams in light rain on day 9 of my trip. Is this covered by warranty?,19,true,4
+T-10422,2026-11-21T02:52,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-790612 has not moved in 8 days. It is stuck at the FedEx facility.,373,true,4
+T-10423,2026-11-21T04:12,phone,standard,sizing,low,Sizing advice for TrailRunner GTX Shoes,I'm usually a medium but between sizes. How does the TrailRunner GTX Shoes run? I want room for a base layer.,93,true,5
+T-10424,2026-11-21T06:24,email,standard,shipping,low,Where is my order HP-342862?,I ordered the Ridgeline 2P Tent 15 days ago and tracking still says label created. Can you tell me when it will ship?,253,true,
+T-10425,2026-11-21T08:58,email,standard,shipping,high,Need it before my trip,My Harbor Rain Shell (order HP-900185) is still in transit and I leave for a backpacking trip in 6 days. Can you expedite or send a replacement?,254,true,
+T-10426,2026-11-21T12:08,phone,standard,sizing,low,Sizing advice for Pine Merino Base Layer,I'm usually a medium but between sizes. How does the Pine Merino Base Layer run? I want room for a base layer.,45,true,4
+T-10427,2026-11-21T15:54,chat,standard,billing,medium,Charged twice for order HP-516516,My card statement shows two charges of $270.95 for order HP-516516. Please refund the duplicate.,30,true,
+T-10428,2026-11-21T19:49,phone,plus,returns,low,How do I exchange for a different size,I need to exchange the Pine Merino Base Layer for one size up. Order HP-536675. Do I need a return label?,54,false,
+T-10429,2026-11-21T21:18,email,standard,returns,low,How do I exchange for a different size,I need to exchange the Summit 45L Pack for one size up. Order HP-175182. Do I need a return label?,614,true,4
+T-10430,2026-11-22T06:29,email,standard,shipping,medium,Wrong address on order,I just noticed order HP-373886 is going to my old address in Boise. Can you change it before it ships?,135,true,3
+T-10431,2026-11-22T08:57,chat,plus,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,117,true,4
+T-10432,2026-11-22T10:14,email,standard,shipping,medium,Where is my order HP-853233?,I ordered the TrailRunner GTX Shoes 8 days ago and tracking still says label created. Can you tell me when it will ship?,176,true,3
+T-10433,2026-11-22T15:39,email,standard,shipping,medium,Tracking hasn't updated,Tracking for HP-632868 has not moved in 10 days. It is stuck at the USPS facility.,393,true,5
+T-10434,2026-11-22T21:43,email,standard,product_defect,high,Arrived damaged,The TrailRunner GTX Shoes from order HP-694570 arrived with a torn panel. The box was crushed too.,90,false,
+T-10435,2026-11-23T01:22,chat,standard,shipping,high,Need it before my trip,My Cascade Water Filter (order HP-213232) is still in transit and I leave for a backpacking trip in 4 days. Can you expedite or send a replacement?,6,true,4
+T-10436,2026-11-23T01:57,phone,standard,shipping,high,Need it before my trip,My TrailRunner GTX Shoes (order HP-815390) is still in transit and I leave for a backpacking trip in 6 days. Can you expedite or send a replacement?,25,true,5
+T-10437,2026-11-23T07:57,web_form,standard,product_defect,urgent,Safety issue with Ridgeline 2P Tent,The Ridgeline 2P Tent has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,18,true,5
+T-10438,2026-11-23T16:15,chat,plus,product_defect,urgent,Safety issue with Pine Merino Base Layer,The Pine Merino Base Layer has a fuel leak near the valve and a flame flared up. I stopped using it immediately. This seems dangerous.,3,true,
+T-10439,2026-11-23T22:57,email,standard,shipping,high,Need it before my trip,My TrailRunner GTX Shoes (order HP-851691) is still in transit and I leave for a backpacking trip in 19 days. Can you expedite or send a replacement?,36,true,4
+T-10440,2026-11-24T00:37,chat,standard,billing,medium,Promo code didn't apply,"I used code TRAIL20 at checkout but I was charged full price, $199.99, for the Summit 45L Pack.",96,false,
+T-10441,2026-11-24T01:55,email,standard,account,medium,Rewards points missing,My rewards points from order HP-863556 never showed up. I should have about 150 points.,234,true,4
+T-10442,2026-11-24T02:37,chat,standard,product_defect,high,Summit 45L Pack broke on first use,The zipper on my Summit 45L Pack split the first time I used it. Order HP-392598. This is really disappointing.,31,true,
+T-10443,2026-11-24T05:31,email,plus,shipping,medium,Package marked delivered but not here,USPS says order HP-326470 was delivered yesterday in Duluth but there is nothing at my door. I checked with neighbors.,163,true,3
+T-10444,2026-11-24T06:22,email,standard,returns,low,Refund not received,"I returned order HP-366277 6 days ago and USPS shows it was delivered to you, but I haven't seen the refund yet.",905,true,
+T-10445,2026-11-24T06:55,chat,standard,account,low,Rewards points missing,My rewards points from order HP-173543 never showed up. I should have about 900 points.,185,true,4
+T-10446,2026-11-24T07:33,web_form,standard,sizing,low,Will the Alpine Trekking Poles fit wide feet?,I have wide feet and most shoes are tight. Does the Alpine Trekking Poles come in wide?,246,true,
+T-10447,2026-11-24T11:33,chat,plus,returns,low,How do I exchange for a different size,I need to exchange the TrailRunner GTX Shoes for one size up. Order HP-744676. Do I need a return label?,93,true,4
+T-10448,2026-11-24T11:43,email,standard,returns,low,How do I exchange for a different size,I need to exchange the Basecamp Down Jacket for one size up. Order HP-293161. Do I need a return label?,149,true,3
+T-10449,2026-11-24T20:05,email,standard,shipping,high,Need it before my trip,My TrailRunner GTX Shoes (order HP-624825) is still in transit and I leave for a backpacking trip in 16 days. Can you expedite or send a replacement?,429,true,
+T-10450,2026-11-24T20:45,chat,standard,account,medium,Delete my account and data,Please delete my account and all personal data you hold about me.,27,true,3
+T-10451,2026-11-24T22:14,chat,standard,product_defect,high,Warranty claim,One of my Cascade Water Filter snapped at the lower section after 17 months. I'd like to file a warranty claim.,49,false,
+T-10452,2026-11-25T01:12,chat,plus,product_defect,high,Warranty claim,One of my TrailRunner GTX Shoes snapped at the lower section after 10 months. I'd like to file a warranty claim.,10,true,4
+T-10453,2026-11-25T02:25,phone,plus,shipping,medium,Where is my order HP-319421?,I ordered the Summit 45L Pack 12 days ago and tracking still says label created. Can you tell me when it will ship?,33,true,4
+T-10454,2026-11-25T05:50,email,standard,returns,low,Return window question,I bought the Ember Camp Stove 18 days ago. Is it still within the return window?,480,true,4
+T-10455,2026-11-25T06:17,chat,standard,sizing,low,Sizing advice for Basecamp Down Jacket,I'm usually a medium but between sizes. How does the Basecamp Down Jacket run? I want room for a base layer.,57,true,5
+T-10456,2026-11-25T07:25,email,standard,shipping,medium,Where is my order HP-825995?,I ordered the Ember Camp Stove 16 days ago and tracking still says label created. Can you tell me when it will ship?,242,true,
+T-10457,2026-11-25T08:38,email,standard,account,low,Can't log in,I keep getting 'invalid password' even after resetting it twice. I need to see my order history.,236,false,
+T-10458,2026-11-25T12:10,web_form,plus,account,low,Can't log in,I keep getting 'invalid password' even after resetting it twice. I need to see my order history.,272,true,
+T-10459,2026-11-25T16:15,email,plus,shipping,high,Wrong address on order,I just noticed order HP-312590 is going to my old address in Boise. Can you change it before it ships?,54,true,
+T-10460,2026-11-26T01:11,web_form,plus,shipping,medium,Package marked delivered but not here,USPS says order HP-601843 was delivered yesterday in Reno but there is nothing at my door. I checked with neighbors.,307,true,3
+T-10461,2026-11-26T07:01,chat,plus,product_defect,high,Warranty claim,One of my Ember Camp Stove snapped at the lower section after 15 months. I'd like to file a warranty claim.,31,true,2
+T-10462,2026-11-26T07:32,email,standard,returns,low,Return request for Pine Merino Base Layer,The Pine Merino Base Layer from order HP-726036 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,612,true,4
+T-10463,2026-11-26T07:42,email,standard,sizing,medium,Will the TrailRunner GTX Shoes fit wide feet?,I have wide feet and most shoes are tight. Does the TrailRunner GTX Shoes come in wide?,388,true,3
+T-10464,2026-11-26T11:39,chat,standard,sizing,medium,Torso length for Cascade Water Filter,My torso is 19 inches. Which size of the Cascade Water Filter should I get?,46,true,4
+T-10465,2026-11-27T02:35,email,plus,billing,medium,Price dropped after I bought,The Cascade Water Filter went on sale 6 days after I bought it. Do you offer price adjustments?,420,true,3
+T-10466,2026-11-27T05:11,chat,plus,shipping,medium,Tracking hasn't updated,Tracking for HP-554347 has not moved in 14 days. It is stuck at the FedEx facility.,178,true,5
+T-10467,2026-11-27T12:54,email,standard,sizing,low,Sizing advice for Drift 20F Sleeping Bag,I'm usually a medium but between sizes. How does the Drift 20F Sleeping Bag run? I want room for a base layer.,178,true,2
+T-10468,2026-11-27T19:26,email,standard,shipping,low,Where is my order HP-881835?,I ordered the Cascade Water Filter 11 days ago and tracking still says label created. Can you tell me when it will ship?,116,true,
+T-10469,2026-11-27T19:35,email,standard,product_defect,high,Warranty claim,One of my Cascade Water Filter snapped at the lower section after 4 months. I'd like to file a warranty claim.,159,true,
+T-10470,2026-11-27T21:45,chat,standard,sizing,low,Will the Drift 20F Sleeping Bag fit wide feet?,I have wide feet and most shoes are tight. Does the Drift 20F Sleeping Bag come in wide?,79,false,
+T-10471,2026-11-27T22:00,chat,standard,shipping,medium,Package marked delivered but not here,UPS says order HP-817740 was delivered yesterday in Asheville but there is nothing at my door. I checked with neighbors.,22,true,5
+T-10472,2026-11-28T04:33,chat,standard,returns,low,Refund not received,"I returned order HP-717889 4 days ago and UPS shows it was delivered to you, but I haven't seen the refund yet.",101,true,
+T-10473,2026-11-28T05:01,chat,standard,sizing,low,Will the Cascade Water Filter fit wide feet?,I have wide feet and most shoes are tight. Does the Cascade Water Filter come in wide?,94,true,
+T-10474,2026-11-28T09:22,email,plus,shipping,medium,Where is my order HP-169230?,I ordered the Basecamp Down Jacket 20 days ago and tracking still says label created. Can you tell me when it will ship?,696,true,5
+T-10475,2026-11-28T11:47,chat,standard,billing,low,Invoice needed for my company,Can you send an invoice with our company name for order HP-304666? Our finance team needs it for reimbursement.,128,true,3
+T-10476,2026-11-28T15:20,chat,plus,product_defect,high,Arrived damaged,The TrailRunner GTX Shoes from order HP-988623 arrived with a torn panel. The box was crushed too.,18,true,
+T-10477,2026-11-28T15:40,email,standard,returns,low,Return request for Alpine Trekking Poles,The Alpine Trekking Poles from order HP-285935 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,777,true,3
+T-10478,2026-11-28T19:11,email,standard,sizing,low,Torso length for Ridgeline 2P Tent,My torso is 19 inches. Which size of the Ridgeline 2P Tent should I get?,176,true,5
+T-10479,2026-11-28T21:27,email,standard,shipping,medium,Where is my order HP-987796?,I ordered the Alpine Trekking Poles 18 days ago and tracking still says label created. Can you tell me when it will ship?,290,true,
+T-10480,2026-11-28T22:42,email,standard,billing,high,Invoice needed for my company,Can you send an invoice with our company name for order HP-645478? Our finance team needs it for reimbursement.,86,true,3
+T-10481,2026-11-28T23:38,email,standard,billing,medium,Price dropped after I bought,The Summit 45L Pack went on sale 9 days after I bought it. Do you offer price adjustments?,258,true,3
+T-10482,2026-11-29T04:19,email,standard,product_defect,urgent,Seam leaking,My Harbor Rain Shell leaked through the seams in light rain on day 2 of my trip. Is this covered by warranty?,39,true,
+T-10483,2026-11-29T06:58,chat,standard,account,low,Can't log in,I keep getting 'invalid password' even after resetting it twice. I need to see my order history.,333,true,3
+T-10484,2026-11-29T08:09,email,plus,returns,low,Return request for Alpine Trekking Poles,The Alpine Trekking Poles from order HP-682431 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,331,true,
+T-10485,2026-11-29T11:26,email,standard,billing,medium,Price dropped after I bought,The Alpine Trekking Poles went on sale 21 days after I bought it. Do you offer price adjustments?,101,false,
+T-10486,2026-11-29T16:51,phone,standard,shipping,medium,Where is my order HP-671277?,I ordered the Cascade Water Filter 5 days ago and tracking still says label created. Can you tell me when it will ship?,19,true,4
+T-10487,2026-11-29T22:16,email,standard,billing,medium,Price dropped after I bought,The Ridgeline 2P Tent went on sale 17 days after I bought it. Do you offer price adjustments?,150,true,4
+T-10488,2026-11-30T02:43,phone,standard,returns,low,Return request for Pine Merino Base Layer,The Pine Merino Base Layer from order HP-792890 doesn't fit my needs. I'd like to return it for a refund. It's unused with tags.,95,false,
+T-10489,2026-11-30T02:44,chat,standard,returns,low,Return window question,I bought the Cascade Water Filter 12 days ago. Is it still within the return window?,286,true,
+T-10490,2026-11-30T04:15,email,plus,shipping,medium,Wrong address on order,I just noticed order HP-341371 is going to my old address in Portland. Can you change it before it ships?,167,true,5
+T-10491,2026-11-30T07:34,chat,standard,billing,medium,Invoice needed for my company,Can you send an invoice with our company name for order HP-645156? Our finance team needs it for reimbursement.,26,true,
+T-10492,2026-11-30T08:59,email,standard,returns,low,Return window question,I bought the Basecamp Down Jacket 5 days ago. Is it still within the return window?,373,true,4
+T-10493,2026-11-30T10:38,email,standard,billing,high,Invoice needed for my company,Can you send an invoice with our company name for order HP-383620? Our finance team needs it for reimbursement.,207,false,
+T-10494,2026-11-30T18:16,email,plus,returns,low,How do I exchange for a different size,I need to exchange the Alpine Trekking Poles for one size up. Order HP-121749. Do I need a return label?,550,true,
+T-10495,2026-12-01T03:15,email,plus,returns,low,How do I exchange for a different size,I need to exchange the Cascade Water Filter for one size up. Order HP-727634. Do I need a return label?,758,true,5
+T-10496,2026-12-01T03:32,email,standard,product_defect,high,Warranty claim,One of my Drift 20F Sleeping Bag snapped at the lower section after 9 months. I'd like to file a warranty claim.,118,true,
+T-10497,2026-12-01T04:29,email,standard,shipping,medium,Where is my order HP-270471?,I ordered the Ridgeline 2P Tent 15 days ago and tracking still says label created. Can you tell me when it will ship?,242,true,3
+T-10498,2026-12-01T05:25,chat,standard,account,medium,Rewards points missing,My rewards points from order HP-169488 never showed up. I should have about 900 points.,21,true,4
+T-10499,2026-12-01T05:34,email,standard,account,low,Change email on my account,I want to change the email on my account. I no longer have access to the old one.,703,true,
+T-10500,2026-12-01T05:48,chat,plus,shipping,low,Where is my order HP-536388?,I ordered the Ridgeline 2P Tent 2 days ago and tracking still says label created. Can you tell me when it will ship?,66,true,
