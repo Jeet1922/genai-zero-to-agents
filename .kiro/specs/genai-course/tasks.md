@@ -85,15 +85,15 @@ full `make lint test`, Conventional Commit, push.
   - [x] 5.8 03.08 How modern LLMs are trained
   - [x] 5.9 Module wrap-up; commit; push
 
-- [ ] 6. Module 04 — Working with LLM APIs
-  - [ ] 6.1 04.01 Chat completions through one provider abstraction
-  - [ ] 6.2 04.02 System prompts, roles, conversation state
-  - [ ] 6.3 04.03 Streaming
-  - [ ] 6.4 04.04 Structured outputs with retry
-  - [ ] 6.5 04.05 Prompt engineering with measured comparisons
-  - [ ] 6.6 04.06 Cost, latency, rate limits, retries, caching
-  - [ ] 6.7 04.07 Context windows and context management
-  - [ ] 6.8 Module wrap-up; commit; push
+- [x] 6. Module 04 — Working with LLM APIs
+  - [x] 6.1 04.01 Chat completions through one provider abstraction
+  - [x] 6.2 04.02 System prompts, roles, conversation state
+  - [x] 6.3 04.03 Streaming
+  - [x] 6.4 04.04 Structured outputs with retry
+  - [x] 6.5 04.05 Prompt engineering with measured comparisons
+  - [x] 6.6 04.06 Cost, latency, rate limits, retries, caching
+  - [x] 6.7 04.07 Context windows and context management
+  - [x] 6.8 Module wrap-up; commit; push
 
 - [ ] 7. Module 05 — Embeddings and Vector Search
   - [ ] 7.1 05.01 Generating embeddings

@@ -39,4 +39,4 @@ By the end of this module you will be able to:
 
 ## Next module
 
-Module 04 — Working with LLM APIs.
+[Module 04 — Working with LLM APIs](../04-llm-apis/README.md)
