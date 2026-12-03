@@ -215,4 +215,4 @@ uv run pytest modules/00-orientation/03-verifying-setup --target=exercises
 
 ## Next
 
-01.01 — Python's Mental Model (Module 01, coming next)
+[01.01 — Python's Mental Model](../../01-python-for-developers/01-pythons-mental-model/README.md)

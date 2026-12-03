@@ -29,4 +29,4 @@ By the end of this module you will be able to:
 
 ## Next module
 
-Module 01 — Python for Experienced Developers.
+[Module 01 — Python for Experienced Developers](../01-python-for-developers/README.md)
