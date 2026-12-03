@@ -1,6 +1,6 @@
 from types import ModuleType
 
-import httpx
+import httpx2
 import pytest
 from fastapi.testclient import TestClient
 
@@ -29,8 +29,8 @@ def test_ticket_crud(api):
 def test_retry_helper(lesson):
     m = lesson("main.py")
     m.carrier_api.flaky_calls = 0
-    with httpx.Client(
-        base_url="https://c.example", transport=httpx.MockTransport(m.carrier_api)
+    with httpx2.Client(
+        base_url="https://c.example", transport=httpx2.MockTransport(m.carrier_api)
     ) as c:
         assert m.get_with_retry(c, "/track/1ZFLAKY").status_code == 200
         assert m.get_with_retry(c, "/track/NOPE").status_code == 404
@@ -80,20 +80,20 @@ def scripted(*outcomes):
     """A MockTransport that returns (or raises) the given outcomes in order, recording calls."""
     calls = []
 
-    def handler(request: httpx.Request) -> httpx.Response:
+    def handler(request: httpx2.Request) -> httpx2.Response:
         calls.append(request.url.path)
         outcome = outcomes[len(calls) - 1]
         if isinstance(outcome, Exception):
             raise outcome
-        return httpx.Response(outcome, json={"status": "delivered"})
+        return httpx2.Response(outcome, json={"status": "delivered"})
 
-    return httpx.Client(
-        base_url="https://carrier.example", transport=httpx.MockTransport(handler)
+    return httpx2.Client(
+        base_url="https://carrier.example", transport=httpx2.MockTransport(handler)
     ), calls
 
 
 def test_fetch_tracking_success_after_retries(exercises: ModuleType):
-    client, calls = scripted(503, httpx.ConnectError("reset"), 200)
+    client, calls = scripted(503, httpx2.ConnectError("reset"), 200)
     assert exercises.fetch_tracking(client, "1Z9") == "delivered"
     assert calls == ["/track/1Z9"] * 3
 
@@ -107,13 +107,13 @@ def test_fetch_tracking_not_found_is_immediate(exercises: ModuleType):
 
 def test_fetch_tracking_gives_up(exercises: ModuleType):
     client, calls = scripted(503, 503, 503)
-    with pytest.raises(httpx.HTTPStatusError):
+    with pytest.raises(httpx2.HTTPStatusError):
         exercises.fetch_tracking(client, "1Z9")
     assert len(calls) == 3
-    client, _ = scripted(httpx.ReadTimeout("slow"), httpx.ReadTimeout("slow"))
-    with pytest.raises(httpx.ReadTimeout):
+    client, _ = scripted(httpx2.ReadTimeout("slow"), httpx2.ReadTimeout("slow"))
+    with pytest.raises(httpx2.ReadTimeout):
         exercises.fetch_tracking(client, "1Z9", attempts=2)
     client, calls = scripted(400)
-    with pytest.raises(httpx.HTTPStatusError):
+    with pytest.raises(httpx2.HTTPStatusError):
         exercises.fetch_tracking(client, "1Z9")
     assert len(calls) == 1

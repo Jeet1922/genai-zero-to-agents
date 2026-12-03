@@ -1,8 +1,8 @@
-"""01.09: HTTP clients with httpx, and a small API service with FastAPI.
+"""01.09: HTTP clients with httpx2, and a small API service with FastAPI.
 
 Builds a ticket service (Pydantic request/response models, path and query parameters,
 dependency injection, 201/404/422 responses) and calls it in-process with TestClient. Then uses
-httpx against a simulated carrier API to show timeouts, status handling, a retry loop, and
+httpx2 against a simulated carrier API to show timeouts, status handling, a retry loop, and
 concurrent async requests. Module 14 grows this into a streaming LLM service.
 
 Run it with:
@@ -18,7 +18,7 @@ import time
 from datetime import UTC, datetime
 from typing import Annotated, Literal
 
-import httpx
+import httpx2
 from pydantic import BaseModel, Field
 
 from common import exit_missing, require, run_main
@@ -109,28 +109,28 @@ def list_tickets(
     return repo.search(priority, limit)
 
 
-# --- A simulated upstream API for the httpx demos -----------------------------------------
-def carrier_api(request: httpx.Request) -> httpx.Response:
-    """httpx.MockTransport handler: answers like a carrier tracking API would."""
+# --- A simulated upstream API for the httpx2 demos -----------------------------------------
+def carrier_api(request: httpx2.Request) -> httpx2.Response:
+    """httpx2.MockTransport handler: answers like a carrier tracking API would."""
     tracking_id = request.url.path.rsplit("/", 1)[-1]
     if tracking_id == "1ZFLAKY":
         carrier_api.flaky_calls += 1  # type: ignore[attr-defined]
         if carrier_api.flaky_calls < 3:  # type: ignore[attr-defined]
-            return httpx.Response(503, json={"error": "try again"})
+            return httpx2.Response(503, json={"error": "try again"})
     if tracking_id.startswith("1Z"):
-        return httpx.Response(200, json={"tracking_id": tracking_id, "status": "in_transit"})
-    return httpx.Response(404, json={"error": "unknown tracking id"})
+        return httpx2.Response(200, json={"tracking_id": tracking_id, "status": "in_transit"})
+    return httpx2.Response(404, json={"error": "unknown tracking id"})
 
 
 carrier_api.flaky_calls = 0  # type: ignore[attr-defined]
 
 
-def get_with_retry(client: httpx.Client, url: str, attempts: int = 3) -> httpx.Response:
+def get_with_retry(client: httpx2.Client, url: str, attempts: int = 3) -> httpx2.Response:
     """Retry on 5xx responses and transport errors; return anything else immediately."""
     for attempt in range(1, attempts + 1):
         try:
             response = client.get(url)
-        except httpx.TransportError:
+        except httpx2.TransportError:
             if attempt == attempts:
                 raise
             continue
@@ -141,7 +141,7 @@ def get_with_retry(client: httpx.Client, url: str, attempts: int = 3) -> httpx.R
 
 
 def main() -> None:
-    banner("01.09 httpx and FastAPI")
+    banner("01.09 httpx2 and FastAPI")
 
     step(1, "Call the FastAPI app in-process with TestClient")
     client = TestClient(app)
@@ -179,16 +179,18 @@ def main() -> None:
     show("paths", sorted(spec["paths"]))
     show("TicketIn required fields", spec["components"]["schemas"]["TicketIn"]["required"])
 
-    step(5, "httpx client: base URL, timeouts, status handling")
-    transport = httpx.MockTransport(carrier_api)
-    with httpx.Client(base_url="https://carrier.example", transport=transport, timeout=2.0) as http:
+    step(5, "httpx2 client: base URL, timeouts, status handling")
+    transport = httpx2.MockTransport(carrier_api)
+    with httpx2.Client(
+        base_url="https://carrier.example", transport=transport, timeout=2.0
+    ) as http:
         r = http.get("/track/1Z999AA1")
         show("200 response JSON", r.json())
         r = http.get("/track/ABC")
         show("404 is not an exception", f"{r.status_code} {r.json()}")
         try:
             r.raise_for_status()
-        except httpx.HTTPStatusError as err:
+        except httpx2.HTTPStatusError as err:
             show("raise_for_status()", type(err).__name__)
 
         step(6, "Retry on 503")
@@ -197,24 +199,24 @@ def main() -> None:
 
     step(7, "Timeouts")
 
-    def slow_transport(request: httpx.Request) -> httpx.Response:
-        raise httpx.ReadTimeout("read timed out", request=request)  # what a slow server causes
+    def slow_transport(request: httpx2.Request) -> httpx2.Response:
+        raise httpx2.ReadTimeout("read timed out", request=request)  # what a slow server causes
 
-    with httpx.Client(transport=httpx.MockTransport(slow_transport), timeout=0.1) as http:
+    with httpx2.Client(transport=httpx2.MockTransport(slow_transport), timeout=0.1) as http:
         try:
             http.get("https://carrier.example/track/1ZSLOW")
-        except httpx.TimeoutException as err:
+        except httpx2.TimeoutException as err:
             show("timeout raises", type(err).__name__)
 
     step(8, "Concurrent requests with AsyncClient")
 
     async def track_many(ids: list[str]) -> list[str]:
-        async def handler(request: httpx.Request) -> httpx.Response:
+        async def handler(request: httpx2.Request) -> httpx2.Response:
             await asyncio.sleep(0.1)  # 100 ms per call
             return carrier_api(request)
 
-        async with httpx.AsyncClient(
-            base_url="https://carrier.example", transport=httpx.MockTransport(handler)
+        async with httpx2.AsyncClient(
+            base_url="https://carrier.example", transport=httpx2.MockTransport(handler)
         ) as http:
             responses = await asyncio.gather(*(http.get(f"/track/{i}") for i in ids))
         return [r.json()["status"] for r in responses]

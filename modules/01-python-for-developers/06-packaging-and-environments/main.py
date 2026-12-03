@@ -11,6 +11,7 @@ Run it with:
 """
 
 import importlib.metadata
+import os
 import re
 import sys
 import sysconfig
@@ -33,12 +34,9 @@ def requirement_name(spec: str) -> str:
 
 def rel(path: str | Path) -> str:
     """Show paths inside the repo relative to it; leave other paths as they are."""
-    resolved = Path(path).resolve()
-    return (
-        resolved.relative_to(REPO_ROOT).as_posix()
-        if resolved.is_relative_to(REPO_ROOT)
-        else str(path)
-    )
+    absolute = Path(os.path.abspath(path))  # abspath keeps symlinks such as .venv/bin/python
+    inside = absolute.is_relative_to(REPO_ROOT)
+    return absolute.relative_to(REPO_ROOT).as_posix() if inside else str(path)
 
 
 def main() -> None:

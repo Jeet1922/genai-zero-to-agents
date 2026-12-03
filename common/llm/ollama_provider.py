@@ -5,11 +5,11 @@ import uuid
 from collections.abc import AsyncIterator, Iterator, Sequence
 from typing import Any
 
-import httpx
-
 from common.config import get_settings
 from common.errors import SetupError, require
 from common.llm.base import ChatResponse, Message, ToolCall, ToolSpec, Usage
+
+CONNECT_ERRORS = {"ConnectError", "ConnectTimeout"}
 
 
 def to_ollama_messages(messages: Sequence[Message]) -> list[dict[str, Any]]:
@@ -118,7 +118,8 @@ class OllamaProvider:
                 problem=f"The Ollama model '{self.model}' is not downloaded.",
                 fix=f"Run: ollama pull {self.model}",
             )
-        if isinstance(exc, ConnectionError | httpx.ConnectError | httpx.ConnectTimeout):
+        # Match by name: the ollama SDK may raise errors from whichever HTTP library it bundles.
+        if isinstance(exc, ConnectionError) or type(exc).__name__ in CONNECT_ERRORS:
             return SetupError(
                 problem=f"Ollama is not reachable at {self.host}.",
                 fix="Start it with 'ollama serve' (or open the Ollama app), then 'make doctor'.",

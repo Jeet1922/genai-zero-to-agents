@@ -49,7 +49,7 @@ def to_markdown(results: list[CheckResult]) -> str:
 
         | Status | Check | Detail | Fix |
         |---|---|---|---|
-        | FAIL | Core packages | missing: httpx | Run 'make setup'. |
+        | FAIL | Core packages | missing: httpx2 | Run 'make setup'. |
 
     Escape any "|" inside cells as "\\|" so the table does not break.
     PASS rows have an empty Fix cell. End the string with a newline.

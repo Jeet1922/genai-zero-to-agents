@@ -63,7 +63,7 @@ computed afterwards from that data.
 |---|---|---|
 | Python | not 3.12 | |
 | uv | not on PATH | |
-| Core packages | `pydantic`, `pydantic_settings`, `httpx`, or `dotenv` missing | |
+| Core packages | `pydantic`, `pydantic_settings`, `httpx2`, or `dotenv` missing | |
 | Dependency group | | not installed yet (the WARN names the module that needs it) |
 | Ollama | | server unreachable or model not pulled (needed from Module 04) |
 | API keys | missing for the provider selected in `GENAI_PROVIDER` | missing but optional |
@@ -133,7 +133,7 @@ Platform: Linux-7.0.0-1020-azure-x86_64-with-glibc2.43
   PASS  Python version         3.12.16
   PASS  uv                     /opt/hostedtoolcache/uv/0.13.12/x86_64/uv
   PASS  Project environment    .venv is active
-  PASS  Core packages          pydantic, pydantic_settings, httpx, dotenv
+  PASS  Core packages          pydantic, pydantic_settings, httpx2, dotenv
   PASS  Group 'python'         installed (Module 01)
   WARN  Group 'ml'             not installed (needed for Module 02)
                                fix: When you reach Module 02: uv sync --group ml

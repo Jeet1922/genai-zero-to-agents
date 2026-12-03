@@ -53,12 +53,12 @@ def test_to_markdown(exercises: ModuleType):
     rs = [
         CheckResult("Python version", "PASS", "3.12.7", "ignored"),
         CheckResult("Docker", "WARN", "not running", "Start Docker."),
-        CheckResult("Core packages", "FAIL", "missing: httpx | pydantic", "Run 'make setup'."),
+        CheckResult("Core packages", "FAIL", "missing: httpx2 | pydantic", "Run 'make setup'."),
     ]
     md = exercises.to_markdown(rs)
     lines = md.splitlines()
     assert lines[0] == "| Status | Check | Detail | Fix |"
-    assert lines[2] == "| FAIL | Core packages | missing: httpx \\| pydantic | Run 'make setup'. |"
+    assert lines[2] == "| FAIL | Core packages | missing: httpx2 \\| pydantic | Run 'make setup'. |"
     assert lines[3].startswith("| WARN | Docker")
     assert lines[4] == "| PASS | Python version | 3.12.7 |  |"
     assert md.endswith("\n")

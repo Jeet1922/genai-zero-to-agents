@@ -3,7 +3,7 @@
 import itertools
 from typing import Literal
 
-import httpx
+import httpx2
 from fastapi import FastAPI, HTTPException, status
 from pydantic import BaseModel, Field
 
@@ -53,12 +53,12 @@ class TrackingNotFoundError(Exception):
     """The carrier does not know this tracking id (HTTP 404)."""
 
 
-def fetch_tracking(client: httpx.Client, tracking_id: str, attempts: int = 3) -> str:
+def fetch_tracking(client: httpx2.Client, tracking_id: str, attempts: int = 3) -> str:
     for attempt in range(1, attempts + 1):
         last = attempt == attempts
         try:
             response = client.get(f"/track/{tracking_id}")
-        except httpx.TransportError:
+        except httpx2.TransportError:
             if last:
                 raise
             continue

@@ -3,7 +3,7 @@
 uv run pytest modules/01-python-for-developers/09-http-clients-and-fastapi --target=exercises
 """
 
-import httpx
+import httpx2
 from fastapi import FastAPI
 
 
@@ -33,13 +33,13 @@ class TrackingNotFoundError(Exception):
     """The carrier does not know this tracking id (HTTP 404)."""
 
 
-def fetch_tracking(client: httpx.Client, tracking_id: str, attempts: int = 3) -> str:
+def fetch_tracking(client: httpx2.Client, tracking_id: str, attempts: int = 3) -> str:
     """GET /track/{tracking_id} and return the JSON "status" field.
 
     - HTTP 404: raise TrackingNotFoundError immediately (retrying will not help)
-    - HTTP 5xx or httpx.TransportError (includes timeouts): retry, up to `attempts` calls total
-    - after the last attempt: raise httpx.HTTPStatusError for a 5xx (response.raise_for_status()),
+    - HTTP 5xx or httpx2.TransportError (includes timeouts): retry, up to `attempts` calls total
+    - after the last attempt: raise httpx2.HTTPStatusError for a 5xx (response.raise_for_status()),
       or re-raise the last TransportError
-    - any other 4xx: raise httpx.HTTPStatusError immediately
+    - any other 4xx: raise httpx2.HTTPStatusError immediately
     """
     raise NotImplementedError("TODO: exercise 3")

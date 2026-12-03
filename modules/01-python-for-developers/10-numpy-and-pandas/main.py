@@ -33,7 +33,8 @@ def numpy_basics() -> None:
     show("array", minutes)
     show("dtype / shape", f"{minutes.dtype} / {minutes.shape}")
     show("minutes / 60 (no loop)", np.round(minutes / 60, 2))
-    show("mean, median, p90", (minutes.mean(), np.median(minutes), np.percentile(minutes, 90)))
+    stats = [float(minutes.mean()), float(np.median(minutes)), float(np.percentile(minutes, 90))]
+    show("mean, median, p90", stats)
 
     step(2, "2-D arrays, axes, and broadcasting")
     # rows = tickets, columns = [first_response_minutes, replies, satisfaction]

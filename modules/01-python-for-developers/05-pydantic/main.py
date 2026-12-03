@@ -93,9 +93,7 @@ PAYLOADS = [
 
 def explain(error: ValidationError) -> list[str]:
     """Flatten Pydantic's structured errors into 'field.path: message' lines."""
-    return [
-        f"{'.'.join(str(p) for p in e['loc']) or '<model>'}: {e['msg']}" for e in error.errors()
-    ]
+    return [f"{'.'.join(str(p) for p in e['loc']) or '<root>'}: {e['msg']}" for e in error.errors()]
 
 
 def main() -> None:
@@ -142,7 +140,11 @@ def main() -> None:
 
     step(7, "JSON Schema: the contract we will give an LLM")
     schema = TriageDecision.model_json_schema()
-    print(json.dumps(schema, indent=2)[:900])
+    show("schema size", f"{len(json.dumps(schema))} characters of JSON")
+    show("required", schema["required"])
+    for name, prop in schema["properties"].items():
+        rule = prop.get("enum") or {k: v for k, v in prop.items() if k in ("type", "maxLength")}
+        show(f"  {name}", rule)
     reply = (
         '{"category": "billing", "priority": "high",'
         ' "summary": "Duplicate charge.", "needs_human": true}'

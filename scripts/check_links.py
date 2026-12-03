@@ -67,12 +67,12 @@ def check_internal(link: Link) -> str | None:
 
 async def check_external(urls: list[str], concurrency: int = 8) -> dict[str, str]:
     """Return {url: status} where status is 'ok', 'rate-limited', or an error description."""
-    import httpx
+    import httpx2
 
     semaphore = asyncio.Semaphore(concurrency)
     results: dict[str, str] = {}
 
-    async with httpx.AsyncClient(
+    async with httpx2.AsyncClient(
         follow_redirects=True, timeout=20, headers={"User-Agent": USER_AGENT}
     ) as client:
 
@@ -96,7 +96,7 @@ async def check_external(urls: list[str], concurrency: int = 8) -> dict[str, str
                         else:
                             status = f"HTTP {code}"
                         break
-                    except httpx.HTTPError as exc:
+                    except httpx2.HTTPError as exc:
                         status = type(exc).__name__
                         await asyncio.sleep(1 + attempt)
                 results[url] = status
