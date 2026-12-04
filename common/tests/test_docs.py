@@ -2,7 +2,10 @@ from common.docs import html_to_text, load_documents, load_golden_qa, split_pass
 
 
 def test_html_to_text_strips_boilerplate() -> None:
-    html = "<html><head><title>x</title></head><body><nav>Menu</nav><h1>Returns</h1><p>Within 60 days.</p><footer>(c)</footer></body></html>"
+    html = (
+        "<html><head><title>x</title></head><body><nav>Menu</nav>"
+        "<h1>Returns</h1><p>Within 60 days.</p><footer>(c)</footer></body></html>"
+    )
     text = html_to_text(html)
     assert "Menu" not in text and "(c)" not in text
     assert "# Returns" in text and "Within 60 days." in text
