@@ -62,6 +62,15 @@ vector = [
     "pgvector>=0.3",
     "rank-bm25>=0.2",
 ]
+# Module 06: document loading and a RAG framework for comparison
+rag = [
+    "pypdf>=5.0",
+    "beautifulsoup4>=4.12",
+    "markdown-it-py>=3.0",
+    "langchain-core>=0.3",
+    "langchain-text-splitters>=0.3",
+    "langchain-ollama>=0.2",
+]
 
 [[tool.uv.index]]
 name = "pytorch-cpu"
@@ -105,7 +114,7 @@ files = ["common"]
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["faiss", "faiss.*", "chromadb", "chromadb.*", "pgvector", "pgvector.*", "rank_bm25", "psycopg", "psycopg.*", "tenacity", "tenacity.*", "tiktoken", "tiktoken.*", "transformers", "transformers.*", "tokenizers", "tokenizers.*", "sklearn", "sklearn.*", "ollama", "ollama.*", "openai", "openai.*", "anthropic", "anthropic.*", "sentence_transformers", "sentence_transformers.*"]
+module = ["pypdf", "pypdf.*", "bs4", "bs4.*", "markdown_it", "markdown_it.*", "langchain_core", "langchain_core.*", "langchain_text_splitters", "langchain_ollama", "faiss", "faiss.*", "chromadb", "chromadb.*", "pgvector", "pgvector.*", "rank_bm25", "psycopg", "psycopg.*", "tenacity", "tenacity.*", "tiktoken", "tiktoken.*", "transformers", "transformers.*", "tokenizers", "tokenizers.*", "sklearn", "sklearn.*", "ollama", "ollama.*", "openai", "openai.*", "anthropic", "anthropic.*", "sentence_transformers", "sentence_transformers.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
