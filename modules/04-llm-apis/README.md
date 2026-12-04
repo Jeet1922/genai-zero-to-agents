@@ -41,4 +41,4 @@ By the end of this module you will be able to:
 
 ## Next module
 
-Module 05 — Embeddings and Vector Search.
+[Module 05 — Embeddings and Vector Search](../05-embeddings-vector-search/README.md)

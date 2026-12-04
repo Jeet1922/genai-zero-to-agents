@@ -68,7 +68,7 @@ No `make` (for example on Windows)? Every Makefile target is a one-line `uv` com
 | 02 | [What Is AI? Foundations](modules/02-ai-foundations/README.md) | A neural network from scratch in NumPy, then in PyTorch | 8 h | Local | Available |
 | 03 | [Language Models and Transformers](modules/03-language-models/README.md) | A BPE tokenizer, attention, and a Transformer block from scratch | 10 h | Local | Available |
 | 04 | [Working with LLM APIs](modules/04-llm-apis/README.md) | One provider interface over Ollama, OpenAI, and Anthropic, with structured output and retries | 7 h | Local (cloud optional) | Available |
-| 05 | Embeddings and Vector Search | Brute-force, HNSW, and hybrid (BM25 + vector) search | 5 h | Local (+ Docker for pgvector) | Planned |
+| 05 | [Embeddings and Vector Search](modules/05-embeddings-vector-search/README.md) | Brute-force, HNSW, and hybrid (BM25 + vector) search | 5 h | Local (+ Docker for pgvector) | Available |
 | 06 | Retrieval-Augmented Generation | A RAG pipeline by hand, measured, then rebuilt with a framework | 10 h | Local | Planned |
 | 07 | Tool Use and Function Calling | Validated, sandboxed tools the model can call | 4 h | Local | Planned |
 | 08 | AI Agents | A ReAct agent from scratch, then LangGraph agents with memory and human approval | 9 h | Local | Planned |

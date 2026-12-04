@@ -40,7 +40,7 @@ full `make lint test`, Conventional Commit, push.
     - _Requirements: 1.3, 1.4, 1.6_
   - [x] 1.9 `.github/workflows/ci.yml`: lockfile, lint, test, lessons, links (+ weekly schedule)
     - _Requirements: 6.5_
-  - [ ] 1.10 `data/`: created with the first module that uses each dataset (tickets: done in Module 01; corpus: done in Module 03 as original text; company docs + golden Q&A: 05; SQLite: 10)
+  - [ ] 1.10 `data/`: created with the first module that uses each dataset (tickets: done in Module 01; corpus: done in Module 03 as original text; company docs + golden Q&A: done in Module 05; SQLite: 10)
   - [x] 1.11 Root README (pitch, Mermaid path, quickstart ≤ 5 commands, module table skeleton, badge, license, contributing)
     - _Requirements: 1.9_
   - [x] 1.12 CI green; committed and pushed. Repo description/topics and default branch need the owner (token lacks admin scope)
@@ -95,13 +95,13 @@ full `make lint test`, Conventional Commit, push.
   - [x] 6.7 04.07 Context windows and context management
   - [x] 6.8 Module wrap-up; commit; push
 
-- [ ] 7. Module 05 — Embeddings and Vector Search
-  - [ ] 7.1 05.01 Generating embeddings
-  - [ ] 7.2 05.02 Brute-force semantic search
-  - [ ] 7.3 05.03 ANN, HNSW, FAISS
-  - [ ] 7.4 05.04 Chroma and pgvector (docker-compose)
-  - [ ] 7.5 05.05 Hybrid search and RRF
-  - [ ] 7.6 Module wrap-up; commit; push
+- [x] 7. Module 05 — Embeddings and Vector Search
+  - [x] 7.1 05.01 Generating embeddings
+  - [x] 7.2 05.02 Brute-force semantic search
+  - [x] 7.3 05.03 ANN, HNSW, FAISS
+  - [x] 7.4 05.04 Chroma and pgvector (docker-compose)
+  - [x] 7.5 05.05 Hybrid search and RRF
+  - [x] 7.6 Module wrap-up; commit; push
 
 - [ ] 8. Module 06 — RAG
   - [ ] 8.1 06.01 RAG from scratch
