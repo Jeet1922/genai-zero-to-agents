@@ -103,16 +103,16 @@ full `make lint test`, Conventional Commit, push.
   - [x] 7.5 05.05 Hybrid search and RRF
   - [x] 7.6 Module wrap-up; commit; push
 
-- [ ] 8. Module 06 — RAG
-  - [ ] 8.1 06.01 RAG from scratch
-  - [ ] 8.2 06.02 Chunking strategies (measured)
-  - [ ] 8.3 06.03 Document loading
-  - [ ] 8.4 06.04 Re-ranking
-  - [ ] 8.5 06.05 Query rewriting, multi-query, HyDE
-  - [ ] 8.6 06.06 Citations and grounding
-  - [ ] 8.7 06.07 Evaluating RAG
-  - [ ] 8.8 06.08 Same pipeline with a framework; comparison
-  - [ ] 8.9 Module wrap-up; commit; push
+- [x] 8. Module 06 — RAG
+  - [x] 8.1 06.01 RAG from scratch
+  - [x] 8.2 06.02 Chunking strategies (measured)
+  - [x] 8.3 06.03 Document loading
+  - [x] 8.4 06.04 Re-ranking
+  - [x] 8.5 06.05 Query rewriting, multi-query, HyDE
+  - [x] 8.6 06.06 Citations and grounding
+  - [x] 8.7 06.07 Evaluating RAG
+  - [x] 8.8 06.08 Same pipeline with a framework (LangChain chosen); comparison
+  - [x] 8.9 Module wrap-up; commit; push
 
 - [ ] 9. Module 07 — Tool Use and Function Calling
   - [ ] 9.1 07.01 Function calling under the hood

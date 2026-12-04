@@ -36,4 +36,4 @@ By the end of this module you will be able to:
 
 ## Next module
 
-Module 06 — Retrieval-Augmented Generation (RAG).
+[Module 06 — Retrieval-Augmented Generation](../06-rag/README.md)

@@ -69,7 +69,7 @@ No `make` (for example on Windows)? Every Makefile target is a one-line `uv` com
 | 03 | [Language Models and Transformers](modules/03-language-models/README.md) | A BPE tokenizer, attention, and a Transformer block from scratch | 10 h | Local | Available |
 | 04 | [Working with LLM APIs](modules/04-llm-apis/README.md) | One provider interface over Ollama, OpenAI, and Anthropic, with structured output and retries | 7 h | Local (cloud optional) | Available |
 | 05 | [Embeddings and Vector Search](modules/05-embeddings-vector-search/README.md) | Brute-force, HNSW, and hybrid (BM25 + vector) search | 5 h | Local (+ Docker for pgvector) | Available |
-| 06 | Retrieval-Augmented Generation | A RAG pipeline by hand, measured, then rebuilt with a framework | 10 h | Local | Planned |
+| 06 | [Retrieval-Augmented Generation](modules/06-rag/README.md) | A RAG pipeline by hand, measured, then rebuilt with a framework | 10 h | Local | Available |
 | 07 | Tool Use and Function Calling | Validated, sandboxed tools the model can call | 4 h | Local | Planned |
 | 08 | AI Agents | A ReAct agent from scratch, then LangGraph agents with memory and human approval | 9 h | Local | Planned |
 | 09 | Multi-Agent Systems | A supervisor with specialist agents, plus failure-mode guards | 5 h | Local | Planned |

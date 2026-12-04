@@ -619,4 +619,4 @@ uv run pytest modules/05-embeddings-vector-search/05-hybrid-search --target=exer
 
 ## Next
 
-06.01 — RAG from Scratch (Module 06, coming next)
+[06.01 — RAG from Scratch](../../06-rag/01-rag-from-scratch/README.md)
