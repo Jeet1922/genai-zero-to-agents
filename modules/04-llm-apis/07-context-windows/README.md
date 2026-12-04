@@ -479,4 +479,4 @@ uv run pytest modules/04-llm-apis/07-context-windows --target=exercises
 
 ## Next
 
-05.01 — Generating Embeddings (Module 05, coming next)
+[05.01 — Generating Embeddings](../../05-embeddings-vector-search/01-generating-embeddings/README.md)
