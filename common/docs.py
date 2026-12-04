@@ -88,7 +88,8 @@ def split_passages(docs: dict[str, str], max_words: int = 120) -> list[Passage]:
     paragraphs up to max_words. Module 06.02 compares better strategies."""
     passages: list[Passage] = []
     for name, text in docs.items():
-        section, buffer = "", []
+        section = ""
+        buffer: list[str] = []
         for block in re.split(r"\n\s*\n", text):
             block = block.strip()
             if not block:
