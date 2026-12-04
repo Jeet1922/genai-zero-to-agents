@@ -11,6 +11,7 @@ GROUPS_01 := python
 GROUPS_02 := python ml
 GROUPS_03 := python ml nlp
 GROUPS_04 := python llm nlp
+GROUPS_05 := python llm nlp vector
 GROUP_FLAGS := $(foreach g,$(GROUPS_$(MODULE)),--group $(g))
 
 help: ## Show available commands
